@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T12:21:33.930201Z",
+  "updatedAt": "2026-11-28T20:29:35.907381Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -1970,41 +1970,41 @@
         "name": "GRAND PRIX OF VALENCIA",
         "circuit": "Circuit Ricardo Tormo",
         "country": "Spain",
-        "race": "2026-11-22T14:00:00Z",
+        "race": "2026-11-29T14:00:00Z",
         "officialUrl": "",
         "eventUuid": "723031d1-27bd-4467-b59c-4cb8f7e081ab",
         "sessions": [
           {
             "name": "FP",
-            "date": "2026-11-20T10:45:00Z"
+            "date": "2026-11-27T10:45:00Z"
           },
           {
             "name": "PR",
-            "date": "2026-11-20T15:00:00Z"
+            "date": "2026-11-27T15:00:00Z"
           },
           {
             "name": "FP",
-            "date": "2026-11-21T10:10:00Z"
+            "date": "2026-11-28T10:10:00Z"
           },
           {
             "name": "Q",
-            "date": "2026-11-21T10:50:00Z"
+            "date": "2026-11-28T10:50:00Z"
           },
           {
             "name": "Q",
-            "date": "2026-11-21T11:15:00Z"
+            "date": "2026-11-28T11:15:00Z"
           },
           {
             "name": "Sprint",
-            "date": "2026-11-21T15:00:00Z"
+            "date": "2026-11-28T15:25:00Z"
           },
           {
             "name": "Warm Up",
-            "date": "2026-11-22T09:40:00Z"
+            "date": "2026-11-29T09:40:00Z"
           },
           {
             "name": "Race",
-            "date": "2026-11-22T14:00:00Z"
+            "date": "2026-11-29T14:00:00Z"
           }
         ]
       }
@@ -2024,7 +2024,7 @@
         "name": "Piloto 2",
         "driver": "",
         "team": "Aprilia",
-        "points": 396.0,
+        "points": 406.0,
         "riderImage": "",
         "bikeImage": ""
       },
@@ -2033,7 +2033,7 @@
         "name": "Piloto 3",
         "driver": "",
         "team": "Aprilia",
-        "points": 394.0,
+        "points": 405.0,
         "riderImage": "",
         "bikeImage": ""
       },
@@ -2042,7 +2042,7 @@
         "name": "Piloto 4",
         "driver": "",
         "team": "KTM",
-        "points": 315.0,
+        "points": 318.0,
         "riderImage": "",
         "bikeImage": ""
       },
@@ -2051,7 +2051,7 @@
         "name": "Piloto 5",
         "driver": "",
         "team": "Aprilia",
-        "points": 309.0,
+        "points": 315.0,
         "riderImage": "",
         "bikeImage": ""
       },
@@ -2060,7 +2060,7 @@
         "name": "Piloto 6",
         "driver": "",
         "team": "Ducati",
-        "points": 298.0,
+        "points": 303.0,
         "riderImage": "",
         "bikeImage": ""
       },
@@ -2078,7 +2078,7 @@
         "name": "Piloto 8",
         "driver": "",
         "team": "Ducati",
-        "points": 204.0,
+        "points": 208.0,
         "riderImage": "",
         "bikeImage": ""
       },
@@ -2096,7 +2096,7 @@
         "name": "Piloto 10",
         "driver": "",
         "team": "KTM",
-        "points": 152.0,
+        "points": 159.0,
         "riderImage": "",
         "bikeImage": ""
       },
@@ -2114,7 +2114,7 @@
         "name": "Piloto 12",
         "driver": "",
         "team": "KTM",
-        "points": 127.0,
+        "points": 129.0,
         "riderImage": "",
         "bikeImage": ""
       },
@@ -2221,7 +2221,7 @@
         "position": 24,
         "name": "Piloto 24",
         "driver": "",
-        "team": "Yamaha",
+        "team": "KTM",
         "points": 6.0,
         "riderImage": "",
         "bikeImage": ""
@@ -2230,8 +2230,8 @@
         "position": 25,
         "name": "Piloto 25",
         "driver": "",
-        "team": "KTM",
-        "points": 5.0,
+        "team": "Yamaha",
+        "points": 6.0,
         "riderImage": "",
         "bikeImage": ""
       },
@@ -2312,19 +2312,19 @@
       {
         "name": "Aprilia",
         "team": "Aprilia",
-        "points": 1382.0,
+        "points": 1409.0,
         "position": 1
       },
       {
         "name": "Ducati",
         "team": "Ducati",
-        "points": 1349.0,
+        "points": 1358.0,
         "position": 2
       },
       {
         "name": "KTM",
         "team": "KTM",
-        "points": 616.0,
+        "points": 629.0,
         "position": 3
       },
       {
@@ -2343,6 +2343,94 @@
   },
   "news": {
     "f1": [
+      {
+        "title": "Hadjar usó un truco de karting durante la clasificación de F1 en Qatar para derrotar a Verstappen",
+        "url": "https://espanol.motorsport.com/f1/news/hadjar-truco-karting-clasificacion-qatar-derrotar-verstappen/10878785/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 20:18:22 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0rVPadG0/s6/isack-hadjar-red-bull-racing-3.jpg"
+      },
+      {
+        "title": "Antonelli cuestiona salir primero en la última tanda de la Q3 en Qatar y perder ante Russell",
+        "url": "https://espanol.motorsport.com/f1/news/kimi-antonelli-cuestiona-salir-primero-qatar-clasificacion-2026/10878783/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 20:08:37 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0JXR5OpY/s6/andrea-kimi-antonelli-mercedes-3.jpg"
+      },
+      {
+        "title": "Por qué Mercedes provocó el enojo de Kimi Antonelli en la Q3 de Qatar",
+        "url": "https://espanol.motorsport.com/f1/news/por-que-mercedes-provoco-enojo-de-kimi-antonelli-q3-qatar/10878766/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 20:02:54 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6Alv8BoY/s6/andrea-kimi-antonelli-mercedes.jpg"
+      },
+      {
+        "title": "\"Desastre total\" en Qatar: Checo Pérez evidencia el rezago operativo del equipo Cadillac",
+        "url": "https://espanol.motorsport.com/f1/news/desastre-total-qatar-checo-perez-rezago-operativo-cadillac/10878771/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 19:59:41 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2jEAO5E0/s6/sergio-perez-cadillac-racing.jpg"
+      },
+      {
+        "title": "Colapinto ve Qatar como \"un golpe de realidad\" para Alpine y espera que sirva para 2027",
+        "url": "https://espanol.motorsport.com/f1/news/colapinto-qatar-golpe-de-realidad-para-alpine/10878760/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 19:49:32 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/Y9lNx5X2/s6/franco-colapinto-alpine.jpg"
+      },
+      {
+        "title": "Horarios y dónde ver en vivo la carrera del GP de Qatar 2026 de la F1 en Latinoamérica",
+        "url": "https://espanol.motorsport.com/f1/news/horarios-donde-ver-carrera-qatar-2026-television-streaming/10878739/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 19:09:23 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YXyKMxP6/s6/george-russell-mercedes.jpg"
+      },
+      {
+        "title": "Russell gana la pole a Antonelli en Qatar, Colapinto 14° y Sergio Pérez 22°",
+        "url": "https://espanol.motorsport.com/f1/news/qatar-2026-clasificacion-russell-pole-antonelli-colapinto-checo-perez/10878736/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 19:04:42 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0kZXbVK6/s6/george-russell-mercedes.jpg"
+      },
+      {
+        "title": "La parrilla de salida para el GP de Qatar de F1 2026",
+        "url": "https://espanol.motorsport.com/f1/news/qatar-parrilla-salida-carrera/10878721/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 19:02:14 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YvKBaLe6/s6/rafael-camara-haas-f1-team.jpg"
+      },
+      {
+        "title": "Antonelli vuelve a liderar en la FP3 de Qatar; Colapinto es 16° y Checo Pérez, 22°",
+        "url": "https://espanol.motorsport.com/f1/news/antonelli-lidera-qatar-fp3-colapinto-checo-perez-resultados/10878654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 15:32:30 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2GdKBMrY/s6/andrea-kimi-antonelli-mercedes.jpg"
+      },
+      {
+        "title": "Una oportunidad de oro para que la F1 y la FIA acierten con el reglamento de 2030",
+        "url": "https://espanol.motorsport.com/f1/news/una-oportunidad-de-oro-para-que-f1-y-fia-acierten-con-el-reglamento-2030/10878131/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 13:05:02 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2dEoR13Y/s6/max-verstappen-red-bull-racing.jpg"
+      },
+      {
+        "title": "La FIA explora el regreso del DRS junto con un sistema push-to-pass para los motores V8 de la F1",
+        "url": "https://espanol.motorsport.com/f1/news/fia-explora-drs-junto-con-push-to-pass-para-motores-v8-de-f1/10878587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 12:31:09 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/68VWnDB2/s6/nikolas-tombazis-fia.jpg"
+      },
       {
         "title": "Por qué Williams infringió el límite de costos de la Fórmula 1",
         "url": "https://espanol.motorsport.com/f1/news/por-que-williams-infringio-limite-de-costos-formula-1-2025/10878567/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
@@ -2374,97 +2462,73 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/0qgKmZkY/s6/george-russell-mercedes-2.jpg"
-      },
-      {
-        "title": "Charles Leclerc explica el trompo en los entrenamientos de Qatar tras un día \"lento\" para Ferrari",
-        "url": "https://espanol.motorsport.com/f1/news/leclerc-explica-trompo-entrenamientos-qatar-dia-lento-ferrari/10878453/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 21:01:22 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0Zq8m7b6/s6/charles-leclerc-ferrari-2.jpg"
-      },
-      {
-        "title": "Verstappen ve a Red Bull desconectado y lejos de Mercedes en Qatar",
-        "url": "https://espanol.motorsport.com/f1/news/verstappen-ve-red-bull-desconectado-lejos-mercedes-qatar/10878451/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 20:56:49 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2dEoRawY/s6/max-verstappen-red-bull-racing.jpg"
-      },
-      {
-        "title": "Antonelli impone su ley en Qatar y Norris se rinde: \"Mercedes está a otro nivel\"",
-        "url": "https://espanol.motorsport.com/f1/news/antonelli-impone-ley-lusail-norris-mercedes-otro-nivel/10878430/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 19:52:52 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2GdKBMrY/s6/andrea-kimi-antonelli-mercedes.jpg"
-      },
-      {
-        "title": "La debilidad de Alpine en las curvas rápidas \"sin dudas nos está perjudicando\" en Qatar, dice Nielsen",
-        "url": "https://espanol.motorsport.com/f1/news/alpine-problemas-curvas-rapidas-qatar/10878427/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 19:50:57 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/63QaDz42/s6/pierre-gasly-alpine.jpg"
-      },
-      {
-        "title": "Mercedes en otro planeta: qué las está haciendo inalcanzables en Qatar",
-        "url": "https://espanol.motorsport.com/f1/news/mercedes-otro-planeta-que-haciendo-inalcanzables-qatar/10878419/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 19:39:35 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6x7LeR4Y/s6/andrea-kimi-antonelli-mercedes.jpg"
-      },
-      {
-        "title": "\"Dimos un paso atrás\": Checo Pérez explica por qué Cadillac cayó al fondo en la FP2 de Qatar",
-        "url": "https://espanol.motorsport.com/f1/news/gp-qatar-2026-checo-perez-explica-error-configuracion-cadillac-fp2/10878417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 19:29:23 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YBVj7O8Y/s6/sergio-perez-cadillac-racing.jpg"
-      },
-      {
-        "title": "La queja de Sainz contra Colapinto en Qatar: \"Corre como si fuera domingo; supongo que es joven\"",
-        "url": "https://espanol.motorsport.com/f1/news/sainz-comentario-colapinto-qatar-viernes/10878413/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 19:24:16 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2y7Q8By6/s6/carlos-sainz-williams.jpg"
-      },
-      {
-        "title": "Franco Colapinto admite que no está cómodo tras un difícil viernes de Alpine en Qatar",
-        "url": "https://espanol.motorsport.com/f1/news/franco-colapinto-viernes-qatar-alpine/10878395/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 18:56:53 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0arEDkr2/s6/franco-colapinto-alpine.jpg"
-      },
-      {
-        "title": "FIA resuelve el caso de Checo Pérez por su retraso en la conferencia de prensa en Qatar",
-        "url": "https://espanol.motorsport.com/f1/news/f1-gp-qatar-2026-resolucion-fia-checo-perez-conferencia/10878386/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 18:39:19 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YK15zrO0/s6/sergio-perez-cadillac-racing.jpg"
-      },
-      {
-        "title": "Los resultados completos de la FP1 y la FP2 del GP de Qatar de F1 2026",
-        "url": "https://espanol.motorsport.com/f1/news/qatar-resultados-practicas-viernes/10878381/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 18:30:05 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/24QGywNY/s6/andrea-kimi-antonelli-mercedes.jpg"
-      },
-      {
-        "title": "Audi pierde la apelación contra Yuki Tsunoda en el GP de Italia: estos son los motivos",
-        "url": "https://espanol.motorsport.com/f1/news/audi-pierde-apelacion-contra-yuki-tsunoda-estos-son-los-motivos/10878376/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 18:24:21 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6AlvL9EY/s6/yuki-tsunoda-racing-bulls.jpg"
       }
     ],
     "moto": [
+      {
+        "title": "Pedro Acosta explica sus dificultades en el sprint de Valencia tras un resultado decepcionante",
+        "url": "https://espanol.motorsport.com/motogp/news/pedro-acosta-explica-dificultades-sprint-de-valencia/10878711/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 17:54:01 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2jEAeVz0/s6/pedro-acosta-red-bull-ktm-fact.jpg"
+      },
+      {
+        "title": "Marc Márquez califica de “injusta” la penalización en la sprint de Valencia tras el incendio",
+        "url": "https://espanol.motorsport.com/motogp/news/marc-marquez-injusta-penalizacion-sprint-valencia-incendio/10878701/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 17:33:58 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YBVjg3KY/s6/marc-marquez-ducati-team.jpg"
+      },
+      {
+        "title": "Por qué Marc Márquez fue penalizado por abandonar la parrilla de Valencia, pese a que no hizo nada mal",
+        "url": "https://espanol.motorsport.com/motogp/news/por-que-marc-marquez-penalizado-abandonar-parrilla-valencia/10878681/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 16:42:58 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6zoDaPL0/s6/marc-marquez-ducati-team-2.jpg"
+      },
+      {
+        "title": "Bastianini: \"El podio era una promesa a KTM, ¡absurdo conseguirlo en Valencia!\"",
+        "url": "https://espanol.motorsport.com/motogp/news/bastianini-podio-promesa-ktm-absurdo-conseguirlo-valencia/10878671/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 16:25:02 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0arEA9k2/s6/jorge-martin-aprilia-racing-te.jpg"
+      },
+      {
+        "title": "MotoGP en Valencia: Marco Bezzecchi domina la sprint, Marc Márquez 13° tras el drama de la salida",
+        "url": "https://espanol.motorsport.com/motogp/news/bezzecchi-gana-sprint-marc-marquez-incendio-valencia/10878641/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 15:00:48 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0kZXKxo6/s6/marco-bezzecchi-aprilia-racing.jpg"
+      },
+      {
+        "title": "La salida abortada acaba con la Ducati de Marc Márquez en llamas en Valencia",
+        "url": "https://espanol.motorsport.com/motogp/news/ducati-marc-marquez-incendia-salida-abortada-sprint-valencia/10878630/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 14:33:12 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YWKAWXeY/s6/marc-marquez-ducati-team.jpg"
+      },
+      {
+        "title": "GP de Valencia de MotoGP 2026: Parrilla de salida completa",
+        "url": "https://espanol.motorsport.com/motogp/news/gp-valencia-motogp-2026-parrilla-salida-completa/10878604/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 13:40:36 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0qgKaepY/s6/marco-bezzecchi-aprilia-racing.jpg"
+      },
+      {
+        "title": "Fabio Quartararo revela cómo Marc Márquez lo “inspiró” en su carrera",
+        "url": "https://espanol.motorsport.com/motogp/news/fabio-quartararo-revela-como-marc-marquez-lo-inspiro/10878562/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 12:15:04 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2QzAXraY/s6/fabio-quartararo-yamaha-factor.jpg"
+      },
       {
         "title": "Zarco, “feliz” de que Marquez esté “escuchando a su cuerpo”: \"Lo vi sufrir\"",
         "url": "https://espanol.motorsport.com/motogp/news/zarco-feliz-de-que-marquez-este-escuchando-a-su-cuerpo/10878398/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
@@ -2520,70 +2584,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/YpbA78j0/s6/davide-tardozzi.jpg"
-      },
-      {
-        "title": "Valencia MotoGP: Marc Márquez termina el primer día del último fin de semana de MotoGP con estilo",
-        "url": "https://espanol.motorsport.com/motogp/news/valencia-marc-marquez-lidera-viernes-valencia-resultados-2026/10878301/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 15:54:52 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6DGgzn7Y/s6/marc-marquez-ducati-team.jpg"
-      },
-      {
-        "title": "¿Qué hará Marc Márquez tras retirarse de MotoGP?",
-        "url": "https://espanol.motorsport.com/motogp/news/marc-marquez-planes-tras-retiro-motogp/10878258/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 15:12:02 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6AlvV19Y/s6/marc-marquez-ducati-team.jpg"
-      },
-      {
-        "title": "¿Quién reemplazará a Marc Márquez en Ducati tras su retiro?",
-        "url": "https://espanol.motorsport.com/motogp/news/quien-reemplazara-marc-marquez-ducati-decision-retiro/10878227/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 13:34:38 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2eZxjOmY/s6/fermin-aldeguer-gresini-racing.jpg"
-      },
-      {
-        "title": "Marc Márquez se despide de MotoGP a su manera y deja un vacío irreemplazable",
-        "url": "https://espanol.motorsport.com/motogp/news/marc-marquez-despide-motogp-deja-vacio-irreemplazable/10878224/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 13:28:30 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6zoD43l0/s6/marc-marquez-ducati-team.jpg"
-      },
-      {
-        "title": "Marc Márquez explica la decisión detrás de su sorprendente retirada de MotoGP",
-        "url": "https://espanol.motorsport.com/motogp/news/marc-marquez-explica-decision-retirada-motogp/10878195/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 12:57:01 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0JXRDQRY/s6/marc-marquez-ducati-team.jpg"
-      },
-      {
-        "title": "GP de Valencia MotoGP: Marco Bezzecchi lidera a Marc Márquez en una fría FP1",
-        "url": "https://espanol.motorsport.com/motogp/news/valencia-motogp-marco-bezzecchi-lidera-marc-marquez-fp1/10878197/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 12:55:43 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YE9ErjPY/s6/marco-bezzecchi-aprilia-racing.jpg"
-      },
-      {
-        "title": "Alberto Puig, sobre el retiro de Marc Márquez: \"No me sorprende, es la decisión correcta\"",
-        "url": "https://espanol.motorsport.com/motogp/news/alberto-puig-sobre-el-retiro-de-marc-marquez-no-me-sorprende-es-la-decision-correcta/10878157/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 10:32:29 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/01QNxLq0/s6/alberto-puig.jpg"
-      },
-      {
-        "title": "Marc Márquez anuncia su retiro inmediato de MotoGP",
-        "url": "https://espanol.motorsport.com/motogp/news/marc-marquez-anuncia-retiro-inmediato-de-motogp/10878135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 09:46:24 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6lmAp4D0/s6/marc-marquez-ducati-team.jpg"
       }
     ]
   },
