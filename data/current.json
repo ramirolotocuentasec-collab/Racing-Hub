@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:29:35.907381Z",
+  "updatedAt": "2026-11-29T01:35:17.733677Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2344,6 +2344,78 @@
   "news": {
     "f1": [
       {
+        "title": "Duelo en clasificación entre compañeros de F1 2026: GP de Qatar",
+        "url": "https://espanol.motorsport.com/f1/news/duelo-clasificacion-companeros-f1-2026-qatar/10878859/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 21:57:45 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YP74peG2/s6/george-russell-mercedes-andrea.jpg"
+      },
+      {
+        "title": "Ben Sulayem criticado en F1 por comparar la seguridad de Qatar con México y Brasil",
+        "url": "https://espanol.motorsport.com/f1/news/f1-ben-sulayem-polemica-mexico-brasil-peligroso-qatar-russell-norris/10878848/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 21:33:22 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6b8ZNOL2/s6/andrea-kimi-antonelli-mercedes-3.jpg"
+      },
+      {
+        "title": "Russell da la vuelta al pronóstico en Lusail, pero es Mercedes la que da miedo",
+        "url": "https://espanol.motorsport.com/f1/news/russell-vuelta-pronostico-lusail-mercedes-da-miedo/10878819/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 21:28:21 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/68Vwp9V2/s6/george-russell-mercedes.jpg"
+      },
+      {
+        "title": "Lando Norris, \"sorprendido\" por el dominante Mercedes en el GP de Qatar de F1",
+        "url": "https://espanol.motorsport.com/f1/news/lando-norris-sorprendido-por-dominante-mercedes-en-qatar/10878838/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 21:26:43 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/25dL1ZQ0/s6/lando-norris-mclaren.jpg"
+      },
+      {
+        "title": "Verstappen señala la fortaleza de Mercedes en Qatar y avisa: “¡Si intento eso, haré un trompo de inmediato!”",
+        "url": "https://espanol.motorsport.com/f1/news/max-verstappen-senala-la-principal-fortaleza-de-mercedes-en-qatar/10878843/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 21:21:20 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/68VwpjV2/s6/max-verstappen-red-bull-racing.jpg"
+      },
+      {
+        "title": "Alpine se aferra a aprovechar \"algún contratiempo\" de sus rivales para avanzar en Qatar",
+        "url": "https://espanol.motorsport.com/f1/news/alpine-apunta-a-aprovechar-algun-contratiempo-con-desgaste-neumaticos-en-qatar/10878840/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 21:12:38 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/01QNjro0/s6/franco-colapinto-alpine.jpg"
+      },
+      {
+        "title": "Hamilton admite que Ferrari sufre en Lusail por falta de agarre, equilibrio y potencia",
+        "url": "https://espanol.motorsport.com/f1/news/hamilton-admite-ferrari-sufre-lusail-equilibrio-potencia/10878821/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 21:06:48 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YBVj75BY/s6/lewis-hamilton-ferrari.jpg"
+      },
+      {
+        "title": "Leclerc: Ferrari no tiene agarre en Lusail y lucha más con Racing Bulls que con Red Bull",
+        "url": "https://espanol.motorsport.com/f1/news/leclerc-ferrari-no-tiene-agarre-lusail-lucha-racing-bulls-con-red-bull/10878795/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 20:38:16 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/63QaVQJ2/s6/charles-leclerc-ferrari.jpg"
+      },
+      {
+        "title": "Rafael Camara recibe una sanción tras la clasificación y cambia la parrilla de salida en Qatar",
+        "url": "https://espanol.motorsport.com/f1/news/rafael-camara-sancion-parrilla-salida-qatar/10878801/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 20:26:14 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6VyKNewY/s6/rafael-camara-haas-f1.jpg"
+      },
+      {
         "title": "Hadjar usó un truco de karting durante la clasificación de F1 en Qatar para derrotar a Verstappen",
         "url": "https://espanol.motorsport.com/f1/news/hadjar-truco-karting-clasificacion-qatar-derrotar-verstappen/10878785/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Sat, 28 Nov 2026 20:18:22 +0000",
@@ -2390,81 +2462,17 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/YXyKMxP6/s6/george-russell-mercedes.jpg"
-      },
-      {
-        "title": "Russell gana la pole a Antonelli en Qatar, Colapinto 14° y Sergio Pérez 22°",
-        "url": "https://espanol.motorsport.com/f1/news/qatar-2026-clasificacion-russell-pole-antonelli-colapinto-checo-perez/10878736/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 28 Nov 2026 19:04:42 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0kZXbVK6/s6/george-russell-mercedes.jpg"
-      },
-      {
-        "title": "La parrilla de salida para el GP de Qatar de F1 2026",
-        "url": "https://espanol.motorsport.com/f1/news/qatar-parrilla-salida-carrera/10878721/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 28 Nov 2026 19:02:14 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YvKBaLe6/s6/rafael-camara-haas-f1-team.jpg"
-      },
-      {
-        "title": "Antonelli vuelve a liderar en la FP3 de Qatar; Colapinto es 16° y Checo Pérez, 22°",
-        "url": "https://espanol.motorsport.com/f1/news/antonelli-lidera-qatar-fp3-colapinto-checo-perez-resultados/10878654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 28 Nov 2026 15:32:30 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2GdKBMrY/s6/andrea-kimi-antonelli-mercedes.jpg"
-      },
-      {
-        "title": "Una oportunidad de oro para que la F1 y la FIA acierten con el reglamento de 2030",
-        "url": "https://espanol.motorsport.com/f1/news/una-oportunidad-de-oro-para-que-f1-y-fia-acierten-con-el-reglamento-2030/10878131/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 28 Nov 2026 13:05:02 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2dEoR13Y/s6/max-verstappen-red-bull-racing.jpg"
-      },
-      {
-        "title": "La FIA explora el regreso del DRS junto con un sistema push-to-pass para los motores V8 de la F1",
-        "url": "https://espanol.motorsport.com/f1/news/fia-explora-drs-junto-con-push-to-pass-para-motores-v8-de-f1/10878587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 28 Nov 2026 12:31:09 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/68VWnDB2/s6/nikolas-tombazis-fia.jpg"
-      },
-      {
-        "title": "Por qué Williams infringió el límite de costos de la Fórmula 1",
-        "url": "https://espanol.motorsport.com/f1/news/por-que-williams-infringio-limite-de-costos-formula-1-2025/10878567/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 28 Nov 2026 11:30:44 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/24QeqOXY/s6/alexander-albon-williams-2.jpg"
-      },
-      {
-        "title": "100% de desgaste en 15 vueltas: los problemas de neumáticos en Qatar superan lo previsto por Pirelli",
-        "url": "https://espanol.motorsport.com/f1/news/100-de-desgaste-en-15-vueltas-problemas-de-neumaticos-en-qatar/10878534/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 28 Nov 2026 09:38:48 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6O7z5j56/s6/pierre-gasly-alpine.jpg"
-      },
-      {
-        "title": "Hankook apunta a entrar en la carrera por el contrato de suministro de neumáticos de la F1",
-        "url": "https://espanol.motorsport.com/f1/news/hankook-apunta-contrato-suministro-neumaticos-f1/10878393/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 28 Nov 2026 09:30:47 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/24QGyxNY/s6/gettyimages-2257247174.jpg"
-      },
-      {
-        "title": "Lo que aprendimos de los entrenamientos del viernes en el GP de Qatar de F1 2026",
-        "url": "https://espanol.motorsport.com/f1/news/lo-que-aprendimos-entrenamientos-viernes-qatar-2026/10878458/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 21:16:58 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0qgKmZkY/s6/george-russell-mercedes-2.jpg"
       }
     ],
     "moto": [
+      {
+        "title": "Los pilotos respaldan a Marc Márquez y cargan contra dirección de carrera tras la sanción en Valencia",
+        "url": "https://espanol.motorsport.com/motogp/news/pilotos-respaldan-a-marc-marquez-y-cargan-contra-direccion-de-carrera-valencia/10878790/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Sat, 28 Nov 2026 20:32:58 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6grQe1mY/s6/marc-marquez-ducati-team-3.jpg"
+      },
       {
         "title": "Pedro Acosta explica sus dificultades en el sprint de Valencia tras un resultado decepcionante",
         "url": "https://espanol.motorsport.com/motogp/news/pedro-acosta-explica-dificultades-sprint-de-valencia/10878711/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
@@ -2576,14 +2584,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/6n7Ag4w0/s6/pedro-acosta-red-bull-ktm-fact-2.jpg"
-      },
-      {
-        "title": "Tardozzi ve correcta la retirada de Marc Márquez pese al shock en Ducati",
-        "url": "https://espanol.motorsport.com/motogp/news/tardozzi-correcta-retirada-marc-marquez-shock-ducati/10878324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Fri, 27 Nov 2026 16:50:54 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YpbA78j0/s6/davide-tardozzi.jpg"
       }
     ]
   },
