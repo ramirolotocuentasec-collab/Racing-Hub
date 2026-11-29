@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:35:17.733677Z",
+  "updatedAt": "2026-11-29T09:27:07.663280Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -749,7 +749,8 @@
             "name": "Race",
             "date": "2026-11-29T16:00:00Z"
           }
-        ]
+        ],
+        "circuitImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Grand_Stand.JPG/1920px-Grand_Stand.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
       },
       {
         "id": "f1-2026-23-yas_marina",
@@ -2006,7 +2007,8 @@
             "name": "Race",
             "date": "2026-11-29T14:00:00Z"
           }
-        ]
+        ],
+        "circuitImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Circuit_Ricardo_Tormo_Formula_E_2021.png/1920px-Circuit_Ricardo_Tormo_Formula_E_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
       }
     ],
     "drivers": [
