@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:56:37.161279Z",
+  "updatedAt": "2026-11-30T22:21:17.190997Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -783,7 +783,8 @@
             "name": "Race",
             "date": "2026-12-06T13:00:00Z"
           }
-        ]
+        ],
+        "circuitImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Etihad_Airways_Flyover_-_Yas_Island%2C_Abu_Dhabi_Grand_Prix.jpg/1920px-Etihad_Airways_Flyover_-_Yas_Island%2C_Abu_Dhabi_Grand_Prix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
       }
     ],
     "drivers": [
@@ -2344,6 +2345,86 @@
   "news": {
     "f1": [
       {
+        "title": "Alonso bromea: su coche del Dakar será más robusto que el Aston Martin de F1",
+        "url": "https://espanol.motorsport.com/f1/news/alonso-bromea-coche-dakar-mas-robusto-aston-martin-f1/10879490/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 30 Nov 2026 16:12:05 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6lmAeEN0/s6/fernando-alonso-aston-martin-r.jpg"
+      },
+      {
+        "title": "Hamilton perdió siete segundos en Qatar por una falla en la pantalla de su Ferrari en el VSC",
+        "url": "https://espanol.motorsport.com/f1/news/hamilton-perdio-siete-segundos-qatar-falla-pantalla-ferrari-vsc/10879460/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 30 Nov 2026 14:11:37 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/63QaVM42/s6/lewis-hamilton-ferrari.jpg"
+      },
+      {
+        "title": "Piastri se hace viral por su humor seco tras bromear con Antonelli y Russell en Qatar",
+        "url": "https://espanol.motorsport.com/f1/news/piastri-viral-humor-seco-bromear-antonelli-russell-qatar/10879438/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 30 Nov 2026 13:50:04 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2GdK9EzY/s6/oscar-piastri-mclaren-3.jpg"
+      },
+      {
+        "title": "Hamilton afirma que Ferrari tiene hasta 40 bhp menos; Vasseur revela un replanteamiento para 2027",
+        "url": "https://espanol.motorsport.com/f1/news/hamilton-afirma-ferrari-desventaja-vasseur-replanteamiento-2027/10879436/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 30 Nov 2026 13:05:33 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2eZxe8jY/s6/lewis-hamilton-ferrari.jpg"
+      },
+      {
+        "title": "Quién durmió mejor anoche tras el GP de Qatar F1 2026: Toto Wolff",
+        "url": "https://espanol.motorsport.com/f1/news/quien-durmio-mejor-anoche-tras-qatar-f1-2026-toto-wolff/10879419/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 30 Nov 2026 12:49:57 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/Y9lNLpG2/s6/toto-wolff-mercedes.jpg"
+      },
+      {
+        "title": "Toto Wolff critica posible venta de TWG de Cadillac F1: \"Es exactamente lo que no queríamos\"",
+        "url": "https://espanol.motorsport.com/f1/news/toto-wolff-critica-posible-venta-twg-cadillac-f1/10879421/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 30 Nov 2026 12:43:38 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YN7vjra6/s6/sergio-perez-cadillac-racing.jpg"
+      },
+      {
+        "title": "Quién durmió peor anoche tras el GP de Qatar de F1 2026: Mohammed Ben Sulayem",
+        "url": "https://espanol.motorsport.com/f1/news/quien-durmio-peor-anoche-qatar-f1-2026-mohammed-ben-sulayem/10879424/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 30 Nov 2026 12:36:53 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2GdK9ZVY/s6/george-russell-mercedes-lando-.jpg"
+      },
+      {
+        "title": "Lance Stroll, en duda para el GP de Abu Dhabi de F1 por un dolor en la espalda",
+        "url": "https://espanol.motorsport.com/f1/news/lance-stroll-en-duda-para-gp-de-abu-dhabi/10879378/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 30 Nov 2026 10:37:55 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2jEAekE0/s6/lance-stroll-aston-martin-raci.jpg"
+      },
+      {
+        "title": "Antonelli podrá correr con Verstappen en Nürburgring tras aprobación de Toto Wolff",
+        "url": "https://espanol.motorsport.com/f1/news/antonelli-podra-correr-con-verstappen-en-nurburgring-aprobación-toto-wolff/10879370/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 30 Nov 2026 10:26:33 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6AlvVP1Y/s6/andrea-kimi-antonelli-mercedes.jpg"
+      },
+      {
+        "title": "¿Cuál fue el extraño problema en el volante que le costó a Hamilton hasta ocho segundos en el GP de Qatar?",
+        "url": "https://espanol.motorsport.com/f1/news/cual-fue-el-problema-en-el-volante-hamilton-en-qatar/10879352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 30 Nov 2026 10:06:04 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6lmAeKL0/s6/lewis-hamilton-ferrari.jpg"
+      },
+      {
         "title": "\"Tengo que pagar muchas pizzas\" – Cómo el jefe de McLaren perdió una apuesta ante el duelo Verstappen-Norris",
         "url": "https://espanol.motorsport.com/f1/news/como-el-jefe-de-mclaren-perdio-una-apuesta-duelo--verstappen-norris/10879259/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Sun, 29 Nov 2026 21:21:08 +0000",
@@ -2382,89 +2463,81 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/6lmAeKL0/s6/lewis-hamilton-ferrari-2.jpg"
-      },
-      {
-        "title": "Ganadores y perdedores de un deslucido Gran Premio de Qatar de F1 2026",
-        "url": "https://espanol.motorsport.com/f1/news/ganadores-y-perdedores-gran-premio-de-qatar-2026/10879227/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 29 Nov 2026 20:05:22 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2jEAeJq0/s6/andrea-kimi-antonelli-mercedes.jpg"
-      },
-      {
-        "title": "Antonelli: “Era el más rápido, pero estaba dispuesto a ceder la victoria a Russell\"",
-        "url": "https://espanol.motorsport.com/f1/news/antonelli-era-mas-rapido-dispuesto-ceder-victoria-russell/10879217/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 29 Nov 2026 19:40:15 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6zoDaZj0/s6/andrea-kimi-antonelli-mercedes-2.jpg"
-      },
-      {
-        "title": "Ferrari termina segunda en constructores, aunque Leclerc admite que no basta",
-        "url": "https://espanol.motorsport.com/f1/news/ferrari-termina-segunda-constructores-leclerc-no-basta/10879188/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 29 Nov 2026 19:28:47 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6DGgZ4KY/s6/charles-leclerc-ferrari.jpg"
-      },
-      {
-        "title": "Briatore califica de \"decepcionante\" y \"pobre\" el paso de Alpine por Qatar",
-        "url": "https://espanol.motorsport.com/f1/news/briatore-alpine-qatar-decepcionante-y-pobre/10879212/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 29 Nov 2026 19:28:05 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6zoDaqw0/s6/franco-colapinto-alpine-flavio.jpg"
-      },
-      {
-        "title": "Checo Pérez revela error en el alerón de Cadillac y pór qué quedó decepcionado en Qatar",
-        "url": "https://espanol.motorsport.com/f1/news/f1-2026-checo-perez-error-aleron-delantero-cadillac-gp-qatar/10879210/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 29 Nov 2026 19:21:56 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6DGgZ7xY/s6/sergio-perez-cadillac-racing.jpg"
-      },
-      {
-        "title": "Colapinto lamenta el problema de Alpine en los pits que \"me costó la carrera\" en Qatar",
-        "url": "https://espanol.motorsport.com/f1/news/colapinto-lamenta-problema-alpine-pits-qatar/10879202/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 29 Nov 2026 19:10:07 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6DGgzpVY/s6/franco-colapinto-alpine.jpg"
-      },
-      {
-        "title": "Gasly denuncia que el Alpine \"no se sentía como un auto de carreras\" durante un \"terrible\" GP de Qatar",
-        "url": "https://espanol.motorsport.com/f1/news/gasly-denuncia-alpine-no-se-sentia-como-un-auto-de-carreras-en-qatar/10879182/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 29 Nov 2026 18:40:42 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YK15Vlk0/s6/pierre-gasly-alpine.jpg"
-      },
-      {
-        "title": "Russell ve “inaceptable” la falta de VSC por escombros en Qatar que le costaron el triunfo",
-        "url": "https://espanol.motorsport.com/f1/news/russell-inaceptable-falta-vsc-escombros-qatar-costaron-triunfo/10879173/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 29 Nov 2026 18:30:09 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/27NobbE0/s6/andrea-kimi-antonelli-mercedes.jpg"
-      },
-      {
-        "title": "Así queda el campeonato de pilotos y constructores tras el GP de Qatar de la F1 2026",
-        "url": "https://espanol.motorsport.com/f1/news/f1-2026-estado-campeonato-pilotos-constructores-tras-gp-qatar/10879144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 29 Nov 2026 17:50:29 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YN7vOjJ6/s6/andrea-kimi-antonelli-mercedes.jpg"
-      },
-      {
-        "title": "Cinco conclusiones rápidas del GP de Qatar de F1 2026",
-        "url": "https://espanol.motorsport.com/f1/news/cinco-conclusiones-rapidas-gp-qatar-f1-2026/10879124/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 29 Nov 2026 17:37:57 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0o5AakbY/s6/george-russell-mercedes.jpg"
       }
     ],
     "moto": [
+      {
+        "title": "Quartararo: la despedida de Yamaha fue más difícil de lo esperado tras años de frustración",
+        "url": "https://espanol.motorsport.com/motogp/news/quartararo-despedida-yamaha-dificil-de-lo-esperado/10879518/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Mon, 30 Nov 2026 19:33:32 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6O7zbqJ6/s6/fabio-quartararo-yamaha-factor.jpg"
+      },
+      {
+        "title": "Pirelli inaugura la era MotoGP: así es la gama Diablo GP que debutará en los test de Valencia",
+        "url": "https://espanol.motorsport.com/motogp/news/pirelli-inaugura-era-motogp-gama-diablo-gp-debutara-test-valencia/10879513/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Mon, 30 Nov 2026 18:09:37 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0o5Aa1wY/s6/gomme-pirelli.jpg"
+      },
+      {
+        "title": "Bagnaia sonríe: tiene luz verde para participar en el test de Valencia con la Aprilia",
+        "url": "https://espanol.motorsport.com/motogp/news/bagnaia-luz-verde-participar-test-valencia-aprilia/10879502/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Mon, 30 Nov 2026 17:05:57 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6b8Zerp2/s6/pecco-bagnaia-aprilia.jpg"
+      },
+      {
+        "title": "Por qué la Agencia Mundial Antidopaje retrasó la llegada de Acosta al box de Ducati",
+        "url": "https://espanol.motorsport.com/motogp/news/por-que-agencia-mundial-antidopaje-retraso-llegada-acosta-ducati/10879500/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Mon, 30 Nov 2026 16:56:12 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0rVPajW0/s6/pedro-acosta-red-bull-ktm-fact.jpg"
+      },
+      {
+        "title": "El adiós de Márquez abre un enorme vacío mediático para MotoGP y Liberty Media",
+        "url": "https://espanol.motorsport.com/motogp/news/adios-marquez-vacio-mediatico-motogp-liberty-media/10879458/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Mon, 30 Nov 2026 16:02:06 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0o5AadwY/s6/marc-marquez-ducati-team-2.jpg"
+      },
+      {
+        "title": "Di Giannantonio: \"La Ducati ha sido mi niña durante 5 años, ha sido una relación de amor y odio\"",
+        "url": "https://espanol.motorsport.com/motogp/news/di-giannantonio-ducati-relacion-amor-odio/10879440/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Mon, 30 Nov 2026 13:11:58 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YXyKMQd6/s6/fabio-di-giannantonio-vr46-rac.jpg"
+      },
+      {
+        "title": "Martín sobre su salida de Aprilia: \"Echaré de menos a las personas que quería matar el año pasado\"",
+        "url": "https://espanol.motorsport.com/motogp/news/jorge-martin-salida-aprilia-echare-menos-personas-que-queria-matar/10879266/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Mon, 30 Nov 2026 12:25:42 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0LdeX1a0/s6/jorge-martin-aprilia-racing-te.jpg"
+      },
+      {
+        "title": "Ganadores y perdedores del GP de Valencia que cerró la temporada de MotoGP",
+        "url": "https://espanol.motorsport.com/motogp/news/ganadores-y-perdedores-gp-de-valencia-2026/10879357/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Mon, 30 Nov 2026 11:05:02 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxWx2/s6/marc-marquez-ducati-team.jpg"
+      },
+      {
+        "title": "La primera Honda de Fabio Quartararo para el test de MotoGP en Valencia será negra",
+        "url": "https://espanol.motorsport.com/motogp/news/primera-honda-quartararo-test-valencia-sera-negra/10879364/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Mon, 30 Nov 2026 10:19:24 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxn82/s6/fabio-quartararo-christian-pup.jpg"
+      },
       {
         "title": "Marc Márquez cerró su carrera en MotoGP con podio, emoción y una lección inesperada",
         "url": "https://espanol.motorsport.com/motogp/news/marc-marquez-cerro-carrera-motogp-podio-leccion-inesperada/10879242/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
@@ -2512,80 +2585,10 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/YK15VAb0/s6/aprilia.jpg"
-      },
-      {
-        "title": "Alex Márquez sobre el final de la carrera de Marc en MotoGP: \"Algo dentro de mí siente que se está rompiendo\"",
-        "url": "https://espanol.motorsport.com/motogp/news/alex-marquez-final-carrera-marc-motogp/10879067/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Sun, 29 Nov 2026 15:10:16 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/68VwpyQ2/s6/alex-marquez-gresini-racing-ma-2.jpg"
-      },
-      {
-        "title": "MotoGP Valencia 2026: Raul Fernández gana la carrera final, Marc Márquez segundo en su despedida",
-        "url": "https://espanol.motorsport.com/motogp/news/motogp-valencia-2026-raul-fernandez-gana-despedida-marc-marquez-podio/10879047/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Sun, 29 Nov 2026 13:57:37 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/25dL1wl0/s6/raul-fernandez-trackhouse-raci.jpg"
-      },
-      {
-        "title": "MotoGP \"no teme\" un declive tras la retirada de Marc Márquez",
-        "url": "https://espanol.motorsport.com/motogp/news/motogp-no-teme-declive-tras-retirada-de-marc-marquez/10878977/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Sun, 29 Nov 2026 11:13:33 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/24QGXvPY/s6/marc-marquez-ducati-team.jpg"
-      },
-      {
-        "title": "Cómo Aprilia puede ser campeón de constructores en Valencia el domingo mientras sus pilotos luchan por el subcampeonato",
-        "url": "https://espanol.motorsport.com/motogp/news/como-aprilia-puede-ser-campeon-valencia-pilotos-subcampeonato/10878952/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Sun, 29 Nov 2026 11:05:02 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0Zq8eXM6/s6/marco-bezzecchi-aprilia-racing.jpg"
-      },
-      {
-        "title": "Marc Márquez antes de su despedida de MotoGP: \"Las emociones hacen que sea difícil rendir\"",
-        "url": "https://espanol.motorsport.com/motogp/news/marc-marquez-emociones-hacen-que-sea-dificil-rendir-valencia/10878950/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Sun, 29 Nov 2026 10:33:05 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0Zq8eRR6/s6/marc-marquez-ducati-team.jpg"
-      },
-      {
-        "title": "Marc Márquez correrá con una Ducati dorada en su despedida de MotoGP",
-        "url": "https://espanol.motorsport.com/motogp/news/marc-marquez-ducati-dorada-carrera-valencia/10878943/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Sun, 29 Nov 2026 10:21:30 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2jEAeGg0/s6/marc-marquez-ducati-3.jpg"
-      },
-      {
-        "title": "Alex Márquez se perderá el GP de Valencia por un broncoespasmo severo",
-        "url": "https://espanol.motorsport.com/motogp/news/alex-marquez-ausente-valencia-por-broncoespasmo-severo/10878941/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Sun, 29 Nov 2026 10:17:28 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/68VwBM92/s6/alex-marquez-gresini-racing.jpg"
-      },
-      {
-        "title": "Los pilotos respaldan a Marc Márquez y cargan contra dirección de carrera tras la sanción en Valencia",
-        "url": "https://espanol.motorsport.com/motogp/news/pilotos-respaldan-a-marc-marquez-y-cargan-contra-direccion-de-carrera-valencia/10878790/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Sat, 28 Nov 2026 20:32:58 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6grQe1mY/s6/marc-marquez-ducati-team-3.jpg"
-      },
-      {
-        "title": "Pedro Acosta explica sus dificultades en el sprint de Valencia tras un resultado decepcionante",
-        "url": "https://espanol.motorsport.com/motogp/news/pedro-acosta-explica-dificultades-sprint-de-valencia/10878711/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Sat, 28 Nov 2026 17:54:01 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2jEAeVz0/s6/pedro-acosta-red-bull-ktm-fact.jpg"
       }
     ]
   },
-  "errors": []
+  "errors": [
+    "MotoGP: RuntimeError: No se encontró la categoría MotoGP."
+  ]
 }
