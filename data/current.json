@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T22:21:17.190997Z",
+  "updatedAt": "2026-12-01T11:07:50.589034Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -1034,7 +1034,7 @@
     ]
   },
   "moto": {
-    "seasonUuid": "e88b4e43-2209-47aa-8e83-0e0b1cedde6e",
+    "seasonUuid": "961b11ab-74b6-4eef-948f-e58568631d14",
     "categoryUuid": "e8c110ad-64aa-4e8e-8a86-f2f152f6a942",
     "races": [
       {
@@ -2588,7 +2588,5 @@
       }
     ]
   },
-  "errors": [
-    "MotoGP: RuntimeError: No se encontró la categoría MotoGP."
-  ]
+  "errors": []
 }
