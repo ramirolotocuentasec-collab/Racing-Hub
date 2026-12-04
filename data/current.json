@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:28:36.765964Z",
+  "updatedAt": "2026-12-04T07:22:40.917453Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -783,7 +783,8 @@
             "name": "Race",
             "date": "2026-12-06T13:00:00Z"
           }
-        ]
+        ],
+        "circuitImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Etihad_Airways_Flyover_-_Yas_Island%2C_Abu_Dhabi_Grand_Prix.jpg/1920px-Etihad_Airways_Flyover_-_Yas_Island%2C_Abu_Dhabi_Grand_Prix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
       }
     ],
     "drivers": [
@@ -2344,127 +2345,143 @@
   "news": {
     "f1": [
       {
-        "title": "Max Verstappen y Kelly Piquet anuncian su segundo hijo juntos antes del GP de Abu Dhabi de F1",
-        "url": "https://espanol.motorsport.com/f1/news/verstappen-kelly-piquet-anuncian-segundo-hijo-juntos-abu-dhabi-2026/10880061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 03 Dec 2026 11:24:38 +0000",
+        "title": "Alex Albon revela que ya intentó correr las 24 Horas de Daytona y espera hacerlo en el futuro",
+        "url": "https://espanol.motorsport.com/f1/news/alex-albon-revela-intento-correr-las-24-horas-de-daytona-y-espera-hacerlo-en-el-futuro/10880158/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Fri, 04 Dec 2026 01:05:02 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0k7gMw80/s6/max-verstappen-red-bull-racing-3.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/YXyKePo6/s6/alexander-albon-williams-3.jpg"
       },
       {
-        "title": "Mercedes probará dos especificaciones del W17 en Abu Dhabi para evaluar la mejora de Sepang",
-        "url": "https://espanol.motorsport.com/f1/news/mercedes-dos-especificaciones-w17-abu-dhabi-evaluar-mejora-sepang/10880059/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 03 Dec 2026 11:21:02 +0000",
+        "title": "George Russell, en el 'punto más bajo del ciclo' tras una F1 2026 increíblemente dura",
+        "url": "https://espanol.motorsport.com/f1/news/george-russell-en-el-punto-mas-bajo-del-ciclo-tras-una-f1-2026-increiblemente-dura/10880188/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Thu, 03 Dec 2026 21:05:02 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6zoDaxe0/s6/george-russell-mercedes.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/68VwpXx2/s6/george-russell-mercedes.jpg"
       },
       {
-        "title": "Lance Stroll listo para disputar el GP de Abu Dhabi de F1 pese a su reciente lesión",
-        "url": "https://espanol.motorsport.com/f1/news/lance-stroll-listo-disputar-abu-dhabi-reciente-lesion/10880055/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 03 Dec 2026 11:13:26 +0000",
+        "title": "\"Odio las baterías\" – Por qué Lando Norris ni siquiera necesita el simulador para saber que la F1 2027 será mejor",
+        "url": "https://espanol.motorsport.com/f1/news/lando-norris-odio-las-baterias-coches-formula-1/10880256/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Thu, 03 Dec 2026 19:10:54 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2Qedx7a2/s6/lance-stroll-aston-martin-raci.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/25dL1Wn0/s6/lando-norris-mclaren.jpg"
       },
       {
-        "title": "Checo Pérez responde al comentario de Ben Sulayem sobre México: \"Una broma de mal gusto\"",
-        "url": "https://espanol.motorsport.com/f1/news/checo-perez-responde-ben-sulayem-comentarios-mexico-f1/10880039/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 03 Dec 2026 10:07:18 +0000",
+        "title": "Charles Leclerc mantiene sus conversaciones con Ferrari \"adentro\" mientras Lewis Hamilton revela un plan interno",
+        "url": "https://espanol.motorsport.com/f1/news/leclerc-mantiene-conversaciones-con-ferrari-adentro-hamilton-revela-plan-interno/10880196/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Thu, 03 Dec 2026 19:07:45 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6Alv9nGY/s6/sergio-perez-cadillac-racing.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/YpbAaBA0/s6/charles-leclerc-ferrari-lewis--3.jpg"
       },
       {
-        "title": "Antonelli: “Necesito desconectar, luego habrá una nueva montaña que escalar”",
-        "url": "https://espanol.motorsport.com/f1/news/antonelli-necesito-desconectar-luego-habra-una-nueva-montana-escalar/10880027/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 03 Dec 2026 09:39:29 +0000",
+        "title": "Max Verstappen responde al elogio de Dale Earnhardt Jr sobre Daytona: \"Solo quiero divertirme\"",
+        "url": "https://espanol.motorsport.com/f1/news/max-verstappen-responde-elogio-de-dale-earnhardt-jr-sobre-daytona/10880156/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Thu, 03 Dec 2026 18:18:31 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0JXR55BY/s6/andrea-kimi-antonelli-mercedes.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/0Zq8eLV6/s6/max-verstappen-red-bull-racing-3.jpg"
       },
       {
-        "title": "GP de Abu Dhabi: graining limitado, pero atención al control de las temperaturas",
-        "url": "https://espanol.motorsport.com/f1/news/gp-abu-dhabi-graining-limitado-atencion-al-control-de-las-temperaturas/10879969/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Wed, 02 Dec 2026 23:35:02 +0000",
+        "title": "George Russell responde al controvertido comentario del presidente de la FIA sobre México y Brasil",
+        "url": "https://espanol.motorsport.com/f1/news/george-russell-responde-comentario-presidente-fia-sobre-mexico-y-brasil/10880178/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Thu, 03 Dec 2026 15:00:59 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0rVxMR50/s6/yuki-tsunoda-red-bull-racing.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/YpbAapg0/s6/george-russell-mercedes-3.jpg"
       },
       {
-        "title": "Ferrari mira a 2027 en el GP de Abu Dhabi: \"Aprovecharemos las enseñanzas\"",
-        "url": "https://espanol.motorsport.com/f1/news/ferrari-mira-a-2027-en-el-gp-de-abu-dhabi/10879967/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Wed, 02 Dec 2026 21:30:04 +0000",
+        "title": "Kimi Antonelli apunta a 2028 para correr en Nürburgring con Max Verstappen tras la luz verde de Toto Wolff",
+        "url": "https://espanol.motorsport.com/f1/news/kimi-antonelli-apunta-a-2028-para-correr-nurburgring-con-max-verstappen/10880163/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Thu, 03 Dec 2026 14:17:41 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2QedxBJ2/s6/lewis-hamilton-ferrari.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/0qgKknyY/s6/andrea-kimi-antonelli-mercedes.jpg"
       },
       {
-        "title": "Dale Earnhardt Jr. compara la participación de Verstappen en las 24 Horas de Daytona con la de Dale Sr.",
-        "url": "https://espanol.motorsport.com/imsa/news/dale-earnhardt-jr-compara-participacion-verstappen-en-daytona-con-la-de-dale-sr/10879964/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Wed, 02 Dec 2026 20:27:15 +0000",
+        "title": "Max Verstappen explica el principal desafío de correr en las 24 Horas de Daytona",
+        "url": "https://espanol.motorsport.com/f1/news/max-verstappen-explica-principal-desafio-de-correr-24-horas-de-daytona/10880148/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Thu, 03 Dec 2026 13:55:58 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/27NobPR0/s6/gettyimages-78605405.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/0mXRaPk6/s6/3-mercedes-amg-team-verstappen.jpg"
       },
       {
-        "title": "Red Bull usará el GP de Abu Dhabi como indicador clave para el desarrollo de la F1 2027",
-        "url": "https://espanol.motorsport.com/f1/news/red-bull-usara-el-gp-de-abu-dhabi-como-indicador-clave-para-el-desarrollo-de-la-f1-2027/10879924/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Wed, 02 Dec 2026 20:05:02 +0000",
+        "title": "Colton Herta no será piloto de reserva de Cadillac en la F1 2027",
+        "url": "https://espanol.motorsport.com/f1/news/colton-herta-no-sera-piloto-reserva-cadillac-en-2027/10880130/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Thu, 03 Dec 2026 13:41:16 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2wlKaOpY/s6/max-verstappen-red-bull-racing.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/0LdelPj0/s6/colton-herta-cadillac-f1-team-2.jpg"
       },
       {
-        "title": "Otmar Szafnauer, exjefe de equipo de Aston Martin, revela la decisión de Honda que lo llevó al desastre en 2026",
-        "url": "https://espanol.motorsport.com/f1/news/szafnauer-explica-desastre-de-honda-en-2026/10879926/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Wed, 02 Dec 2026 17:46:51 +0000",
+        "title": "Max Verstappen confirma su última carrera de F1 con Gianpiero Lambiase",
+        "url": "https://espanol.motorsport.com/f1/news/max-verstappen-confirma-ultima-carrera-f1-con-gianpiero-lambiase/10880125/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Thu, 03 Dec 2026 12:58:32 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6VyKNMNY/s6/fernando-alonso-aston-martin-r.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/254qaPJ0/s6/max-verstappen-red-bull-racing-3.jpg"
       },
       {
-        "title": "Lo que Max Verstappen y Red Bull quieren entender sobre el dominio de Mercedes",
-        "url": "https://espanol.motorsport.com/f1/news/lo-que-max-verstappen-y-red-bull-quieren-entender-sobre-mercedes/10879867/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Wed, 02 Dec 2026 17:11:11 +0000",
+        "title": "Cadillac: La especulación de Toto Wolff sobre la posible venta es \"ruido innecesario\"",
+        "url": "https://espanol.motorsport.com/f1/news/cadillac-especulacion-toto-wolff-posible-venta-ruido-innecesario/10880086/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Thu, 03 Dec 2026 12:32:19 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6b8ZeJL2/s6/andrea-kimi-antonelli-mercedes.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/YE9EDr5Y/s6/sergio-perez-cadillac-racing-2.jpg"
       },
       {
-        "title": "Cinco cosas a tener en cuenta en el GP de Abu Dhabi de F1",
-        "url": "https://espanol.motorsport.com/f1/news/cinco-cosas-a-tener-en-cuenta-gp-de-abu-dhabi-2026/10879937/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Wed, 02 Dec 2026 16:07:20 +0000",
+        "title": "Hamilton propone a Ferrari un plan para gestionar su duelo en pista con Leclerc",
+        "url": "https://espanol.motorsport.com/f1/news/hamilton-propone-ferrari-plan-gestionar-duelo-leclerc/10880088/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Thu, 03 Dec 2026 11:59:16 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2Qe8m832/s6/f1-cars-lined-up-at-the-start-.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/27NobmR0/s6/lewis-hamilton-ferrari.jpg"
       },
       {
-        "title": "Max Verstappen confirma su participación en las 24 Horas de Daytona con un inesperado equipo Mercedes",
-        "url": "https://espanol.motorsport.com/imsa/news/max-verstappen-confirma-participacion-24-horas-de-daytona-2027/10879921/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Wed, 02 Dec 2026 15:03:13 +0000",
+        "title": "Hamilton responde a la afirmación de Nico Rosberg sobre la factura de Mercedes de $360,000",
+        "url": "https://espanol.motorsport.com/f1/news/hamilton-responde-afirmacion-nico-rosberg-factura-mercedes-choques/10880083/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Thu, 03 Dec 2026 11:46:01 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YBVjgvWY/s6/max-verstappen-verstappen-raci-2.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/YMXb1yK2/s6/lewis-hamilton-ferrari-3.jpg"
       },
       {
-        "title": "Felipe Drugovich probará con Cadillac en el test de Abu Dhabi",
-        "url": "https://espanol.motorsport.com/f1/news/felipe-drugovich-test-con-cadillac-abu-dhabi/10879903/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Wed, 02 Dec 2026 14:06:15 +0000",
+        "title": "Cadillac descarta impacto por situación de TWG para la F1 2027: \"Todo sigue con normalidad\"",
+        "url": "https://espanol.motorsport.com/f1/news/cadillac-f1-budkowski-responde-dudas-futuro-equipo-twg-2027/10880075/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Thu, 03 Dec 2026 11:37:44 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YBVowx7Y/s6/felipe-drugovich-andretti-form-2.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/YN7vVXP6/s6/dan-towriss-cadillac-racing-ma.jpg"
       },
       {
-        "title": "Nico Rosberg revela cómo reaccionaron Toto Wolff y Niki Lauda a su sorprendente salida de la F1",
-        "url": "https://espanol.motorsport.com/f1/news/nico-rosberg-revela-reaccion-toto-wolff-y-niki-lauda-tras-retiro-f1/10879835/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Wed, 02 Dec 2026 11:51:08 +0000",
+        "title": "Colapinto explica la \"clara diferencia\" que Alpine debe dejar atrás para la F1 2027",
+        "url": "https://espanol.motorsport.com/f1/news/colapinto-explica-clara-diferencia-alpine-debe-dejar-atras-para-2027/10880067/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Thu, 03 Dec 2026 11:27:30 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2wlKJOKY/s6/nico-rosberg-mercedes.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/YpbAaXd0/s6/franco-colapinto-alpine-2.jpg"
       }
     ],
     "moto": [
+      {
+        "title": "Neumáticos Pirelli en MotoGP: mayor margen de presión, pero se mantiene la regla de presión mínima",
+        "url": "https://espanol.motorsport.com/motogp/news/neumaticos-pirelli-en-motogp-mayor-margen-de-presion-pero-se-mantiene-la-regla-de-presion-minima/10880194/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Thu, 03 Dec 2026 22:05:02 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0o5Aa1wY/s6/neumaticos-pirelli-motogp-2027.jpg"
+      },
+      {
+        "title": "Cómo Marc Márquez comunicó a Ducati su retirada de MotoGP",
+        "url": "https://espanol.motorsport.com/motogp/news/como-marc-marquez-comunico-a-ducati-su-retirada-de-motogp/10880258/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Thu, 03 Dec 2026 20:05:02 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2Qedxg32/s6/marc-marquez-ducati-team.jpg"
+      },
       {
         "title": "Bagnaia sonríe tras su debut con Aprilia: \"Me gustaría despertarme en Sepang\"",
         "url": "https://espanol.motorsport.com/motogp/news/bagnaia-debut-con-aprilia-test-valencia/10879914/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
@@ -2568,22 +2585,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/0o5Aa1wY/s6/gomme-pirelli.jpg"
-      },
-      {
-        "title": "Bagnaia sonríe: tiene luz verde para participar en el test de Valencia con la Aprilia",
-        "url": "https://espanol.motorsport.com/motogp/news/bagnaia-luz-verde-participar-test-valencia-aprilia/10879502/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Mon, 30 Nov 2026 17:05:57 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6b8Zerp2/s6/pecco-bagnaia-aprilia.jpg"
-      },
-      {
-        "title": "Por qué la Agencia Mundial Antidopaje retrasó la llegada de Acosta al box de Ducati",
-        "url": "https://espanol.motorsport.com/motogp/news/por-que-agencia-mundial-antidopaje-retraso-llegada-acosta-ducati/10879500/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Mon, 30 Nov 2026 16:56:12 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0rVPajW0/s6/pedro-acosta-red-bull-ktm-fact.jpg"
       }
     ]
   },
