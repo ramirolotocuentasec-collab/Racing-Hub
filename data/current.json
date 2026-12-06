@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:50:00.425960Z",
+  "updatedAt": "2026-12-06T02:54:52.360067Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -783,8 +783,7 @@
             "name": "Race",
             "date": "2026-12-06T13:00:00Z"
           }
-        ],
-        "circuitImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Etihad_Airways_Flyover_-_Yas_Island%2C_Abu_Dhabi_Grand_Prix.jpg/1920px-Etihad_Airways_Flyover_-_Yas_Island%2C_Abu_Dhabi_Grand_Prix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        ]
       }
     ],
     "drivers": [
