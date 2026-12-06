@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:40:44.678147Z",
+  "updatedAt": "2026-12-06T19:31:14.205841Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -783,8 +783,7 @@
             "name": "Race",
             "date": "2026-12-06T13:00:00Z"
           }
-        ],
-        "circuitImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Etihad_Airways_Flyover_-_Yas_Island%2C_Abu_Dhabi_Grand_Prix.jpg/1920px-Etihad_Airways_Flyover_-_Yas_Island%2C_Abu_Dhabi_Grand_Prix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        ]
       }
     ],
     "drivers": [
@@ -793,56 +792,56 @@
         "name": "Andrea Kimi Antonelli",
         "driver": "ANT",
         "team": "Mercedes",
-        "points": 427.0
+        "points": 442.0
       },
       {
         "position": 2,
         "name": "Max Verstappen",
         "driver": "VER",
         "team": "Red Bull",
-        "points": 316.0
+        "points": 341.0
       },
       {
         "position": 3,
         "name": "George Russell",
         "driver": "RUS",
         "team": "Mercedes",
-        "points": 282.0
+        "points": 292.0
       },
       {
         "position": 4,
-        "name": "Lewis Hamilton",
-        "driver": "HAM",
-        "team": "Ferrari",
-        "points": 275.0
-      },
-      {
-        "position": 5,
         "name": "Lando Norris",
         "driver": "NOR",
         "team": "McLaren",
-        "points": 274.0
+        "points": 286.0
+      },
+      {
+        "position": 5,
+        "name": "Lewis Hamilton",
+        "driver": "HAM",
+        "team": "Ferrari",
+        "points": 283.0
       },
       {
         "position": 6,
         "name": "Charles Leclerc",
         "driver": "LEC",
         "team": "Ferrari",
-        "points": 256.0
+        "points": 262.0
       },
       {
         "position": 7,
         "name": "Oscar Piastri",
         "driver": "PIA",
         "team": "McLaren",
-        "points": 182.0
+        "points": 200.0
       },
       {
         "position": 8,
         "name": "Isack Hadjar",
         "driver": "HAD",
         "team": "Red Bull",
-        "points": 126.0
+        "points": 130.0
       },
       {
         "position": 9,
@@ -856,7 +855,7 @@
         "name": "Pierre Gasly",
         "driver": "GAS",
         "team": "Alpine F1 Team",
-        "points": 52.0
+        "points": 54.0
       },
       {
         "position": 11,
@@ -877,7 +876,7 @@
         "name": "Oliver Bearman",
         "driver": "BEA",
         "team": "Haas F1 Team",
-        "points": 23.0
+        "points": 24.0
       },
       {
         "position": 14,
@@ -969,25 +968,25 @@
         "position": 1,
         "name": "Mercedes",
         "team": "Mercedes",
-        "points": 709.0
+        "points": 734.0
       },
       {
         "position": 2,
         "name": "Ferrari",
         "team": "Ferrari",
-        "points": 531.0
+        "points": 545.0
       },
       {
         "position": 3,
-        "name": "Red Bull",
-        "team": "Red Bull",
-        "points": 456.0
+        "name": "McLaren",
+        "team": "McLaren",
+        "points": 486.0
       },
       {
         "position": 4,
-        "name": "McLaren",
-        "team": "McLaren",
-        "points": 456.0
+        "name": "Red Bull",
+        "team": "Red Bull",
+        "points": 485.0
       },
       {
         "position": 5,
@@ -999,13 +998,13 @@
         "position": 6,
         "name": "Alpine F1 Team",
         "team": "Alpine F1 Team",
-        "points": 87.0
+        "points": 89.0
       },
       {
         "position": 7,
         "name": "Haas F1 Team",
         "team": "Haas F1 Team",
-        "points": 31.0
+        "points": 32.0
       },
       {
         "position": 8,
@@ -2345,124 +2344,124 @@
   "news": {
     "f1": [
       {
-        "title": "Cómo el rompecabezas de Mercedes en Abu Dhabi podría afectar su 2027 en la F1",
-        "url": "https://espanol.motorsport.com/f1/news/como-rompecabezas-de-mercedes-en-abu-dhabi-podria-afectar-su-2027/10880947/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 11:37:46 +0000",
+        "title": "Ganadores y perdedores del apasionante final de temporada de F1 2026: el GP de Abu Dhabi",
+        "url": "https://espanol.motorsport.com/f1/news/ganadores-perdedores-final-temporada-f1-2026-abu-dhabi/10881128/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 19:12:15 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0JXRyvpY/s6/george-russell-mercedes-2.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/2wlK8n8Y/s6/max-verstappen-red-bull-racing-2.jpg"
       },
       {
-        "title": "McLaren detalla el futuro rol de Gianpiero Lambiase en la F1 y el acuerdo con Red Bull",
-        "url": "https://espanol.motorsport.com/f1/news/mclaren-detalla-futuro-rol-gianpiero-lambiase-y-acuerdo-con-red-bull/10880951/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 11:33:45 +0000",
+        "title": "Cómo la F1 pasó del caos de Melbourne a la redención en Abu Dhabi en solo 273 días",
+        "url": "https://espanol.motorsport.com/f1/news/como-f1-paso-caos-melbourne-redencion-abu-dhabi-solo-273-dias/10881120/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 18:32:44 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6gplLMm0/s6/oracle-red-bull-racing-team-ra.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/6n7baNR0/s6/andrea-kimi-antonelli-mercedes-2.jpg"
       },
       {
-        "title": "McLaren, sobre la pelea con Red Bull en Abu Dhabi: \"Verstappen querrá ganar, no jugar juegos tácticos\"",
-        "url": "https://espanol.motorsport.com/f1/news/mclaren-sobre-la-pelea-abu-dhabi-con-red-bull/10880945/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 11:31:33 +0000",
+        "title": "Checo Pérez revela qué frenó su carrera en Abu Dhabi y promete presionar a Cadillac en 2027",
+        "url": "https://espanol.motorsport.com/f1/news/checo-perez-defiende-nivel-2026-gp-abu-dhabi-cadillac-f1/10881115/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 18:11:39 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0JXRy5yY/s6/isack-hadjar-red-bull-racing-m.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/YN7v5q36/s6/sergio-perez-cadillac-racing.jpg"
       },
       {
-        "title": "Cómo Isack Hadjar elevó su nivel en F1: \"Ver a los otros chicos manejar me dio hambre\"",
-        "url": "https://espanol.motorsport.com/f1/news/como-isack-hadjar-elevo-su-nivel-en-f1/10880949/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 11:21:57 +0000",
+        "title": "Sancionan a Norris en Abu Dhabi y Red Bull gana a McLaren el tercer lugar de constructores de la F1 2026",
+        "url": "https://espanol.motorsport.com/f1/news/sancion-lando-norris-abu-dhabi-red-bull-tercer-lugar-constructores-f1/10881104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 17:42:36 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0rVPJOq0/s6/isack-hadjar-red-bull-racing-2.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/0LdeRrm0/s6/lando-norris-mclaren.jpg"
       },
       {
-        "title": "Lewis Hamilton: las simulaciones de Ferrari están \"muy lejos\" cada fin de semana de F1",
-        "url": "https://espanol.motorsport.com/f1/news/lewis-hamilton-simulaciones-ferrari-estan-muy-lejos-cada-fin-de-semana-de-f1/10880920/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 11:09:52 +0000",
+        "title": "Leclerc lamenta el flojo final de Ferrari y pide entender las carencias del coche",
+        "url": "https://espanol.motorsport.com/f1/news/leclerc-lamenta-flojo-final-ferrari-pide-entender-carencias-coche/10881091/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 17:09:00 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/25dL5Dk0/s6/lewis-hamilton-ferrari-2.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/YXyK7x76/s6/charles-leclerc-ferrari.jpg"
       },
       {
-        "title": "¿Ayudará Max Verstappen a Isack Hadjar a ganar el GP de Abu Dhabi de F1?",
-        "url": "https://espanol.motorsport.com/f1/news/ayudara-max-verstappen-a-isack-hadjar-a-ganar-en-abu-dhabi/10880929/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 11:06:59 +0000",
+        "title": "De la pole a un final \"vergonzoso\" para Hadjar: ¿cuál fue el problema en su Red Bull?",
+        "url": "https://espanol.motorsport.com/f1/news/hadjar-problemas-red-bull-carrera-abu-dhabi/10881085/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 17:02:02 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/63QaRMg2/s6/isack-hadjar-red-bull-racing.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/YMXbjyn2/s6/isack-hadjar-red-bull-racing.jpg"
       },
       {
-        "title": "Zak Brown lanza una dura crítica al dueño de Cadillac F1: \"TWG no es bueno para el deporte\"",
-        "url": "https://espanol.motorsport.com/f1/news/zak-brown-dura-critica-dueno-cadillac-f1-twg-no-es-bueno-para-el-deporte/10880908/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 10:21:45 +0000",
+        "title": "Vasseur: \"Terminamos en segundo lugar, pero ese no era el objetivo\" del 2026",
+        "url": "https://espanol.motorsport.com/f1/news/vasseur-terminamos-segundo-lugar-no-era-objetivo-2026/10881075/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 17:00:06 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/0o5AJ1bY/s6/lewis-hamilton-ferrari.jpg"
       },
       {
-        "title": "El GP de Abu Dhabi firma un nuevo contrato de 10 años con la F1 y seguirá al menos hasta 2040",
-        "url": "https://espanol.motorsport.com/f1/news/gp-de-abu-dhabi-nuevo-contrato-de-10-anos-con-f1-hasta-2040/10880915/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 10:18:12 +0000",
+        "title": "¿Russell le reclamó a Sergio Pérez tras la carrera en Abu Dhabi? Te contamos lo que realmente pasó",
+        "url": "https://espanol.motorsport.com/f1/news/russell-reclamo-sergio-perez-carrera-abu-dhabi-contamos-verdad/10881070/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 16:26:00 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2Qe8m832/s6/f1-cars-lined-up-at-the-start-.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/YBVjddJY/s6/george-russell-mercedes.jpg"
       },
       {
-        "title": "Mercedes señala el asfalto de Abu Dhabi como clave del rendimiento que impidió a Antonelli luchar por la pole",
-        "url": "https://espanol.motorsport.com/f1/news/mercedes-asfalto-abu-dhabi-clave-rendimiento-impidio-antonelli/10880832/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 05 Dec 2026 18:33:25 +0000",
+        "title": "Verstappen admite que pensó en retirarse de la carrera en Abu Dhabi, pero quería cumplir una promesa",
+        "url": "https://espanol.motorsport.com/f1/news/verstappen-admite-penso-retirarse-carrera-abu-dhabi-cumplir-promesa/10881053/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 16:09:36 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0Zq8NdL6/s6/andrea-kimi-antonelli-mercedes.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/68Vw1PQ2/s6/max-verstappen-red-bull-racing.jpg"
       },
       {
-        "title": "Así terminan los duelos entre compañeros en la F1 2026 tras la clasificación en Abu Dhabi",
-        "url": "https://espanol.motorsport.com/f1/news/duelos-companeros-clasificacion-abu-dhabi-2026/10880731/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 05 Dec 2026 18:30:03 +0000",
+        "title": "Colapinto lamenta \"la peor largada del año\" tras terminar cerca de los puntos en Abu Dhabi",
+        "url": "https://espanol.motorsport.com/f1/news/colapinto-lamenta-peor-largada-del-ano-tras-terminar-cerca-de-los-puntos-en-abu-dhabi/10881056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 16:09:13 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6n7ba7l0/s6/charles-leclerc-ferrari-george.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/YN7v59P6/s6/franco-colapinto-alpine-2.jpg"
       },
       {
-        "title": "McLaren se veía favorito para la pole, pero Norris admite: \"Estamos donde merecemos estar\"",
-        "url": "https://espanol.motorsport.com/f1/news/mclaren-estamos-donde-merecemos-abu-dhabi/10880828/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 05 Dec 2026 18:10:47 +0000",
+        "title": "Antonelli: “Alonso me hizo perder tiempo; pude luchar por la victoria” en Abu Dhabi",
+        "url": "https://espanol.motorsport.com/f1/news/antonelli-alonso-me-hizo-perder-tiempo-victoria-abu-dhabi/10881036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 16:00:28 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YWKAMVBY/s6/oscar-piastri-mclaren.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/6DGgrv9Y/s6/andrea-kimi-antonelli-mercedes.jpg"
       },
       {
-        "title": "Hamilton se siente incomprendido por Ferrari y defiende su intención de colaborar",
-        "url": "https://espanol.motorsport.com/f1/news/hamilton-incomprendido-por-ferrari-defiende-su-intencion-colaborar/10880822/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 05 Dec 2026 17:57:09 +0000",
+        "title": "Todos los resultados del Gran Premio de Abu Dhabi de F1 2026",
+        "url": "https://espanol.motorsport.com/f1/news/abu-dhabi-resultados-carrera/10881039/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 15:51:27 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6n7ba1g0/s6/lewis-hamilton-ferrari.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/YMXbjQg2/s6/max-verstappen-red-bull-racing.jpg"
       },
       {
-        "title": "A qué hora es la última carrrera de F1 2026 en Abu Dhabi y cómo verla por TV y streaming",
-        "url": "https://espanol.motorsport.com/f1/news/horarios-carrera-abu-dhabi-f1-2026-donde-ver-en-vivo-colapinto-checo-perez/10880817/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 05 Dec 2026 17:40:58 +0000",
+        "title": "Así queda el estado final del campeonato de pilotos y constructores de la F1 2026",
+        "url": "https://espanol.motorsport.com/f1/news/estado-final-campeonato-pilotos-constructores-f1-2026/10881014/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 15:04:53 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6x7LBz1Y/s6/isack-hadjar-red-bull-racing.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/25dL5bM0/s6/max-verstappen-red-bull-racing.jpg"
       },
       {
-        "title": "La bronca de Bortoleto tras la falla en su Audi en Abu Dhabi mientras aumenta la tensión con Haas",
-        "url": "https://espanol.motorsport.com/f1/news/bortoleto-furioso-falla-mecanica-audi-clasificacion-abu-dhabi/10880806/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 05 Dec 2026 17:39:43 +0000",
+        "title": "Cinco conclusiones rápidas de un espectacular GP de Abu Dhabi de F1 2026",
+        "url": "https://espanol.motorsport.com/f1/news/cinco-conclusiones-rapidas-gp-abu-dhabi-2026/10880999/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 14:53:46 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YP74Xmj2/s6/gabriel-bortoleto-audi-f1-team-2.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/YBVjdb8Y/s6/valtteri-bottas-cadillac-racin.jpg"
       },
       {
-        "title": "\"Yo mismo estoy sorprendido\": Hadjar celebra su pole de debut en la F1 en Abu Dhabi",
-        "url": "https://espanol.motorsport.com/f1/news/hadjar-sorprendido-celebra-pole-debut-f1-abu-dhabi-/10880796/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 05 Dec 2026 17:11:10 +0000",
+        "title": "Norris bajo investigación y el tercer lugar del campeonato de constructores de F1 2026 en duda",
+        "url": "https://espanol.motorsport.com/f1/news/norris-bajo-investigacion-tercer-lugar-campeonato-f1-2026-duda-/10880993/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 14:41:58 +0000",
         "source": "Motorsport.com",
         "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/Y9lNOzx2/s6/isack-hadjar-red-bull-racing.jpg"
+        "image": "https://cdn-1.motorsport.com/images/amp/68Vw1AB2/s6/lando-norris-mclaren.jpg"
       }
     ],
     "moto": [
