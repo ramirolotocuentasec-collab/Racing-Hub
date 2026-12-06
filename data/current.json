@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:54:52.360067Z",
+  "updatedAt": "2026-12-06T11:40:44.678147Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -783,7 +783,8 @@
             "name": "Race",
             "date": "2026-12-06T13:00:00Z"
           }
-        ]
+        ],
+        "circuitImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Etihad_Airways_Flyover_-_Yas_Island%2C_Abu_Dhabi_Grand_Prix.jpg/1920px-Etihad_Airways_Flyover_-_Yas_Island%2C_Abu_Dhabi_Grand_Prix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
       }
     ],
     "drivers": [
@@ -2344,6 +2345,70 @@
   "news": {
     "f1": [
       {
+        "title": "Cómo el rompecabezas de Mercedes en Abu Dhabi podría afectar su 2027 en la F1",
+        "url": "https://espanol.motorsport.com/f1/news/como-rompecabezas-de-mercedes-en-abu-dhabi-podria-afectar-su-2027/10880947/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 11:37:46 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0JXRyvpY/s6/george-russell-mercedes-2.jpg"
+      },
+      {
+        "title": "McLaren detalla el futuro rol de Gianpiero Lambiase en la F1 y el acuerdo con Red Bull",
+        "url": "https://espanol.motorsport.com/f1/news/mclaren-detalla-futuro-rol-gianpiero-lambiase-y-acuerdo-con-red-bull/10880951/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 11:33:45 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6gplLMm0/s6/oracle-red-bull-racing-team-ra.jpg"
+      },
+      {
+        "title": "McLaren, sobre la pelea con Red Bull en Abu Dhabi: \"Verstappen querrá ganar, no jugar juegos tácticos\"",
+        "url": "https://espanol.motorsport.com/f1/news/mclaren-sobre-la-pelea-abu-dhabi-con-red-bull/10880945/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 11:31:33 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0JXRy5yY/s6/isack-hadjar-red-bull-racing-m.jpg"
+      },
+      {
+        "title": "Cómo Isack Hadjar elevó su nivel en F1: \"Ver a los otros chicos manejar me dio hambre\"",
+        "url": "https://espanol.motorsport.com/f1/news/como-isack-hadjar-elevo-su-nivel-en-f1/10880949/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 11:21:57 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0rVPJOq0/s6/isack-hadjar-red-bull-racing-2.jpg"
+      },
+      {
+        "title": "Lewis Hamilton: las simulaciones de Ferrari están \"muy lejos\" cada fin de semana de F1",
+        "url": "https://espanol.motorsport.com/f1/news/lewis-hamilton-simulaciones-ferrari-estan-muy-lejos-cada-fin-de-semana-de-f1/10880920/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 11:09:52 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/25dL5Dk0/s6/lewis-hamilton-ferrari-2.jpg"
+      },
+      {
+        "title": "¿Ayudará Max Verstappen a Isack Hadjar a ganar el GP de Abu Dhabi de F1?",
+        "url": "https://espanol.motorsport.com/f1/news/ayudara-max-verstappen-a-isack-hadjar-a-ganar-en-abu-dhabi/10880929/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 11:06:59 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/63QaRMg2/s6/isack-hadjar-red-bull-racing.jpg"
+      },
+      {
+        "title": "Zak Brown lanza una dura crítica al dueño de Cadillac F1: \"TWG no es bueno para el deporte\"",
+        "url": "https://espanol.motorsport.com/f1/news/zak-brown-dura-critica-dueno-cadillac-f1-twg-no-es-bueno-para-el-deporte/10880908/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 10:21:45 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren.jpg"
+      },
+      {
+        "title": "El GP de Abu Dhabi firma un nuevo contrato de 10 años con la F1 y seguirá al menos hasta 2040",
+        "url": "https://espanol.motorsport.com/f1/news/gp-de-abu-dhabi-nuevo-contrato-de-10-anos-con-f1-hasta-2040/10880915/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 10:18:12 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2Qe8m832/s6/f1-cars-lined-up-at-the-start-.jpg"
+      },
+      {
         "title": "Mercedes señala el asfalto de Abu Dhabi como clave del rendimiento que impidió a Antonelli luchar por la pole",
         "url": "https://espanol.motorsport.com/f1/news/mercedes-asfalto-abu-dhabi-clave-rendimiento-impidio-antonelli/10880832/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Sat, 05 Dec 2026 18:33:25 +0000",
@@ -2398,70 +2463,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/Y9lNOzx2/s6/isack-hadjar-red-bull-racing.jpg"
-      },
-      {
-        "title": "Leclerc admite frustración con los coches actuales y ve difícil remontar en Abu Dhabi",
-        "url": "https://espanol.motorsport.com/f1/news/leclerc-frustracion-coches-actuales-ve-dificil-remontar-abu-dhabi-2026/10880788/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 05 Dec 2026 16:55:41 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0rVPJoy0/s6/charles-leclerc-ferrari.jpg"
-      },
-      {
-        "title": "Verstappen, frustrado por sus problemas con el Red Bull en Abu Dhabi ante la pole de Hadjar",
-        "url": "https://espanol.motorsport.com/f1/news/verstappen-frustrado-abu-dhabi-pole-hadjar/10880778/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 05 Dec 2026 16:43:25 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2GdKEjEY/s6/max-verstappen-red-bull-racing.jpg"
-      },
-      {
-        "title": "Checo Pérez explica su último lugar en Abu Dhabi y apunta a pelear con Aston Martin",
-        "url": "https://espanol.motorsport.com/f1/news/checo-perez-explica-ultimo-lugar-abu-dhabi-apunta-pelear-aston-martin/10880785/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 05 Dec 2026 16:37:18 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0arEJMP2/s6/sergio-perez-cadillac-racing.jpg"
-      },
-      {
-        "title": "\"Se deshicieron del viejo\" - Hamilton lanza un dardo a Helmut Marko tras la primera pole de Isack Hadjar en F1",
-        "url": "https://espanol.motorsport.com/f1/news/se-deshicieron-del-viejo-hamilton-lanza-un-dardo-a-marko-tras-pole-de-hadjar/10880774/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 05 Dec 2026 16:29:14 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0LdeRlN0/s6/lewis-hamilton-ferrari-isack-h.jpg"
-      },
-      {
-        "title": "Hamilton: \"Hice una vuelta como en los viejos tiempos, como en Mercedes, pero apenas soy sexto\"",
-        "url": "https://espanol.motorsport.com/f1/news/hamilton-declaraciones-clasificacion-abu-dhabi-mercedes-2026/10880772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 05 Dec 2026 16:26:49 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/01QNy8o0/s6/lewis-hamilton-ferrari.jpg"
-      },
-      {
-        "title": "Colapinto confiesa que Abu Dhabi \"es la misma historia que Qatar\" para Alpine",
-        "url": "https://espanol.motorsport.com/f1/news/colapinto-abu-dhabi-clasificacion-alpine/10880758/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 05 Dec 2026 16:16:49 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YBVjdzlY/s6/franco-colapinto-alpine.jpg"
-      },
-      {
-        "title": "Los comisarios castigan a Haas tras la clasificación de la F1 en Abu Dhabi",
-        "url": "https://espanol.motorsport.com/f1/news/comisarios-castigan-haas-tras-clasificacion-abu-dhabi/10880743/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 05 Dec 2026 15:55:47 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6DGgrmJY/s6/oliver-bearman-haas-f1-team.jpg"
-      },
-      {
-        "title": "Los resultados completos de la clasificación del GP de Abu Dhabi de F1 2026",
-        "url": "https://espanol.motorsport.com/f1/news/abu-dhabi-clasificacion-resultados/10880727/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 05 Dec 2026 15:27:25 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/01QNyoQ0/s6/andrea-kimi-antonelli-mercedes.jpg"
       }
     ],
     "moto": [
