@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T19:31:14.205841Z",
+  "updatedAt": "2026-12-07T01:28:58.596683Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -806,14 +806,14 @@
         "name": "George Russell",
         "driver": "RUS",
         "team": "Mercedes",
-        "points": 292.0
+        "points": 294.0
       },
       {
         "position": 4,
         "name": "Lando Norris",
         "driver": "NOR",
         "team": "McLaren",
-        "points": 286.0
+        "points": 284.0
       },
       {
         "position": 5,
@@ -968,7 +968,7 @@
         "position": 1,
         "name": "Mercedes",
         "team": "Mercedes",
-        "points": 734.0
+        "points": 736.0
       },
       {
         "position": 2,
@@ -978,15 +978,15 @@
       },
       {
         "position": 3,
-        "name": "McLaren",
-        "team": "McLaren",
-        "points": 486.0
-      },
-      {
-        "position": 4,
         "name": "Red Bull",
         "team": "Red Bull",
         "points": 485.0
+      },
+      {
+        "position": 4,
+        "name": "McLaren",
+        "team": "McLaren",
+        "points": 484.0
       },
       {
         "position": 5,
@@ -2344,6 +2344,14 @@
   "news": {
     "f1": [
       {
+        "title": "McLaren evalúa solicitar el derecho de revisión tras la \"decepcionante\" sanción a Norris en Abu Dhabi",
+        "url": "https://espanol.motorsport.com/f1/news/mclaren-evalua-derecho-de-revision-por-sancion-a-norris-abu-dhabi/10881136/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 06 Dec 2026 20:15:20 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/01QNybD0/s6/lando-norris-mclaren.jpg"
+      },
+      {
         "title": "Ganadores y perdedores del apasionante final de temporada de F1 2026: el GP de Abu Dhabi",
         "url": "https://espanol.motorsport.com/f1/news/ganadores-perdedores-final-temporada-f1-2026-abu-dhabi/10881128/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Sun, 06 Dec 2026 19:12:15 +0000",
@@ -2454,14 +2462,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/YBVjdb8Y/s6/valtteri-bottas-cadillac-racin.jpg"
-      },
-      {
-        "title": "Norris bajo investigación y el tercer lugar del campeonato de constructores de F1 2026 en duda",
-        "url": "https://espanol.motorsport.com/f1/news/norris-bajo-investigacion-tercer-lugar-campeonato-f1-2026-duda-/10880993/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 14:41:58 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/68Vw1AB2/s6/lando-norris-mclaren.jpg"
       }
     ],
     "moto": [
