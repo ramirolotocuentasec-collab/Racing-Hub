@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:29:05.591515Z",
+  "updatedAt": "2026-12-07T23:59:32.271122Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2344,127 +2344,151 @@
   "news": {
     "f1": [
       {
+        "title": "Zak Brown critica la sanción a Norris que dejó a McLaren sin la P3 de constructores",
+        "url": "https://espanol.motorsport.com/f1/news/zak-brown-emite-un-comunicado-despues-de-que-una-sancion-tardia-a-lando-norris-le-costara-a-mclaren/10881381/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 07 Dec 2026 22:03:11 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/25dLzOE0/s6/lando-norris-mclaren-zak-brown-3.jpg"
+      },
+      {
+        "title": "La estrategia de McLaren le costó a Oscar Piastri la victoria en Abu Dhabi, dice Jolyon Palmer",
+        "url": "https://espanol.motorsport.com/f1/news/estrategia-mclaren-costo-piastri-victoria-abu-dhabi/10881368/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 07 Dec 2026 21:12:29 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6O7zVRW6/s6/oscar-piastri-mclaren-3.jpg"
+      },
+      {
+        "title": "\"Voy a desconectar la radio\" - Qué hubo detrás de la frustración de Leclerc por las órdenes de equipo en Ferrari",
+        "url": "https://espanol.motorsport.com/f1/news/que-hubo-detras-de-la-frustracion-de-leclerc-por-las-ordenes-en-ferrari/10881308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 07 Dec 2026 19:05:03 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/63QaROg2/s6/charles-leclerc-ferrari.jpg"
+      },
+      {
+        "title": "¿Qué hubo detrás de la tardía parada en boxes de McLaren y realmente le costó la victoria a Piastri?",
+        "url": "https://espanol.motorsport.com/f1/news/que-hubo-detras-de-parada-boxes-mclaren-victoria-piastri/10881365/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 07 Dec 2026 18:19:20 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2dEoJN3Y/s6/oscar-piastri-mclaren-3.jpg"
+      },
+      {
+        "title": "Leclerc planea mudarse a Maranello en invierno con su familia",
+        "url": "https://espanol.motorsport.com/f1/news/leclerc-planea-mudarse-a-maranello-con-familia-ferrari/10881359/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 07 Dec 2026 18:02:55 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YBVjddBY/s6/charles-leclerc-ferrari-3.jpg"
+      },
+      {
+        "title": "Fernando Alonso: El coche de F1 de Aston Martin fue \"al límite de ser inseguro\" en 2026",
+        "url": "https://espanol.motorsport.com/f1/news/alonso-coche-f1-aston-martin-limite-inseguro-2026/10881340/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 07 Dec 2026 16:59:04 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0mXyJe46/s6/fernando-alonso-aston-martin-r.jpg"
+      },
+      {
+        "title": "Y finalmente, un Gran Premio de Abu Dhabi que valió la pena mirar",
+        "url": "https://espanol.motorsport.com/f1/news/un-gran-premio-de-abu-dhabi-que-valio-la-pena-mirar/10881295/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 07 Dec 2026 14:32:23 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6b8ZJL32/s6/max-verstappen-red-bull-racing.jpg"
+      },
+      {
+        "title": "Qué pilotos participarán en las pruebas de la Fórmula 1 en Abu Dhabi",
+        "url": "https://espanol.motorsport.com/f1/news/test-abu-dhabi-pilotos-colapinto/10881288/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 07 Dec 2026 13:22:03 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YpbAJdW0/s6/franco-colapinto-alpine.jpg"
+      },
+      {
+        "title": "Max Verstappen: \"No voy a tocar este coche nunca más, quizás solo para limpiarlo\"",
+        "url": "https://espanol.motorsport.com/f1/news/max-verstappen-no-voy-a-tocar-este-coche-nunca-mas/10881286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 07 Dec 2026 13:06:47 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg"
+      },
+      {
+        "title": "Por qué Carlos Sainz no puede creer que sus rivales eviten el test de neumáticos de F1 en Abu Dhabi",
+        "url": "https://espanol.motorsport.com/f1/news/por-que-carlos-sainz-no-puede-creer-que-sus-rivales-eviten-el-test-de-neumaticos-en-abu-dhabi/10881265/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 07 Dec 2026 12:07:14 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2dEoJ4wY/s6/carlos-sainz-williams-sergio-p.jpg"
+      },
+      {
+        "title": "Red Bull y McLaren \"tienen un plan\" para el cambio de equipo de Gianpiero Lambiase",
+        "url": "https://espanol.motorsport.com/f1/news/red-bull-y-mclaren-tienen-un-plan-para-gianpiero-lambiase/10881263/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 07 Dec 2026 11:53:28 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YW781gKY/s6/max-verstappen-and-gianpiero-l.jpg"
+      },
+      {
+        "title": "¿Quién durmió peor anoche tras el GP de Abu Dhabi? Lawrence Stroll",
+        "url": "https://espanol.motorsport.com/f1/news/quien-durmio-peor-anoche-tras-el-gp-de-abu-dhabi-lawrence-stroll/10881259/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 07 Dec 2026 11:43:26 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YBVjdWBY/s6/lawrence-stroll.jpg"
+      },
+      {
+        "title": "¿Quién durmió mejor anoche tras el GP de Abu Dhabi? Gianpiero Lambiase",
+        "url": "https://espanol.motorsport.com/f1/news/quien-durmio-mejor-anoche-tras-el-gp-de-abu-dhabi-gianpiero-lambiase/10881257/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 07 Dec 2026 11:40:34 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6VRQ35l6/s6/gianpiero-lambiase-red-bull-ra.jpg"
+      },
+      {
+        "title": "Mike Krack deja Aston Martin antes de la esperada reestructuración directiva en el equipo de F1",
+        "url": "https://espanol.motorsport.com/f1/news/mike-krack-deja-aston-martin-f1/10881249/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Mon, 07 Dec 2026 11:31:29 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YN7v44b6/s6/mike-krack-aston-martin-chief-.jpg"
+      },
+      {
         "title": "McLaren evalúa solicitar el derecho de revisión tras la \"decepcionante\" sanción a Norris en Abu Dhabi",
         "url": "https://espanol.motorsport.com/f1/news/mclaren-evalua-derecho-de-revision-por-sancion-a-norris-abu-dhabi/10881136/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Sun, 06 Dec 2026 20:15:20 +0000",
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/01QNybD0/s6/lando-norris-mclaren.jpg"
-      },
-      {
-        "title": "Ganadores y perdedores del apasionante final de temporada de F1 2026: el GP de Abu Dhabi",
-        "url": "https://espanol.motorsport.com/f1/news/ganadores-perdedores-final-temporada-f1-2026-abu-dhabi/10881128/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 19:12:15 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2wlK8n8Y/s6/max-verstappen-red-bull-racing-2.jpg"
-      },
-      {
-        "title": "Cómo la F1 pasó del caos de Melbourne a la redención en Abu Dhabi en solo 273 días",
-        "url": "https://espanol.motorsport.com/f1/news/como-f1-paso-caos-melbourne-redencion-abu-dhabi-solo-273-dias/10881120/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 18:32:44 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6n7baNR0/s6/andrea-kimi-antonelli-mercedes-2.jpg"
-      },
-      {
-        "title": "Checo Pérez revela qué frenó su carrera en Abu Dhabi y promete presionar a Cadillac en 2027",
-        "url": "https://espanol.motorsport.com/f1/news/checo-perez-defiende-nivel-2026-gp-abu-dhabi-cadillac-f1/10881115/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 18:11:39 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YN7v5q36/s6/sergio-perez-cadillac-racing.jpg"
-      },
-      {
-        "title": "Sancionan a Norris en Abu Dhabi y Red Bull gana a McLaren el tercer lugar de constructores de la F1 2026",
-        "url": "https://espanol.motorsport.com/f1/news/sancion-lando-norris-abu-dhabi-red-bull-tercer-lugar-constructores-f1/10881104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 17:42:36 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0LdeRrm0/s6/lando-norris-mclaren.jpg"
-      },
-      {
-        "title": "Leclerc lamenta el flojo final de Ferrari y pide entender las carencias del coche",
-        "url": "https://espanol.motorsport.com/f1/news/leclerc-lamenta-flojo-final-ferrari-pide-entender-carencias-coche/10881091/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 17:09:00 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YXyK7x76/s6/charles-leclerc-ferrari.jpg"
-      },
-      {
-        "title": "De la pole a un final \"vergonzoso\" para Hadjar: ¿cuál fue el problema en su Red Bull?",
-        "url": "https://espanol.motorsport.com/f1/news/hadjar-problemas-red-bull-carrera-abu-dhabi/10881085/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 17:02:02 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YMXbjyn2/s6/isack-hadjar-red-bull-racing.jpg"
-      },
-      {
-        "title": "Vasseur: \"Terminamos en segundo lugar, pero ese no era el objetivo\" del 2026",
-        "url": "https://espanol.motorsport.com/f1/news/vasseur-terminamos-segundo-lugar-no-era-objetivo-2026/10881075/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 17:00:06 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0o5AJ1bY/s6/lewis-hamilton-ferrari.jpg"
-      },
-      {
-        "title": "¿Russell le reclamó a Sergio Pérez tras la carrera en Abu Dhabi? Te contamos lo que realmente pasó",
-        "url": "https://espanol.motorsport.com/f1/news/russell-reclamo-sergio-perez-carrera-abu-dhabi-contamos-verdad/10881070/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 16:26:00 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YBVjddJY/s6/george-russell-mercedes.jpg"
-      },
-      {
-        "title": "Verstappen admite que pensó en retirarse de la carrera en Abu Dhabi, pero quería cumplir una promesa",
-        "url": "https://espanol.motorsport.com/f1/news/verstappen-admite-penso-retirarse-carrera-abu-dhabi-cumplir-promesa/10881053/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 16:09:36 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/68Vw1PQ2/s6/max-verstappen-red-bull-racing.jpg"
-      },
-      {
-        "title": "Colapinto lamenta \"la peor largada del año\" tras terminar cerca de los puntos en Abu Dhabi",
-        "url": "https://espanol.motorsport.com/f1/news/colapinto-lamenta-peor-largada-del-ano-tras-terminar-cerca-de-los-puntos-en-abu-dhabi/10881056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 16:09:13 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YN7v59P6/s6/franco-colapinto-alpine-2.jpg"
-      },
-      {
-        "title": "Antonelli: “Alonso me hizo perder tiempo; pude luchar por la victoria” en Abu Dhabi",
-        "url": "https://espanol.motorsport.com/f1/news/antonelli-alonso-me-hizo-perder-tiempo-victoria-abu-dhabi/10881036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 16:00:28 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6DGgrv9Y/s6/andrea-kimi-antonelli-mercedes.jpg"
-      },
-      {
-        "title": "Todos los resultados del Gran Premio de Abu Dhabi de F1 2026",
-        "url": "https://espanol.motorsport.com/f1/news/abu-dhabi-resultados-carrera/10881039/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 15:51:27 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YMXbjQg2/s6/max-verstappen-red-bull-racing.jpg"
-      },
-      {
-        "title": "Así queda el estado final del campeonato de pilotos y constructores de la F1 2026",
-        "url": "https://espanol.motorsport.com/f1/news/estado-final-campeonato-pilotos-constructores-f1-2026/10881014/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 15:04:53 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/25dL5bM0/s6/max-verstappen-red-bull-racing.jpg"
-      },
-      {
-        "title": "Cinco conclusiones rápidas de un espectacular GP de Abu Dhabi de F1 2026",
-        "url": "https://espanol.motorsport.com/f1/news/cinco-conclusiones-rapidas-gp-abu-dhabi-2026/10880999/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sun, 06 Dec 2026 14:53:46 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YBVjdb8Y/s6/valtteri-bottas-cadillac-racin.jpg"
       }
     ],
     "moto": [
+      {
+        "title": "Rossi carga contra Agostini y Márquez por la celebración del décimo título en Portimao",
+        "url": "https://espanol.motorsport.com/motogp/news/rossi-carga-contra-agostini-marquez-celebracion-decimo-titulo-portimao/10881378/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Mon, 07 Dec 2026 20:22:25 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0qgKmvkY/s6/marc-marquez-ducati.jpg"
+      },
+      {
+        "title": "Aprilia: Pecco Bagnaia aporta nueva energía, pero necesita tiempo para adaptarse",
+        "url": "https://espanol.motorsport.com/motogp/news/aprilia-pecco-bagnaia-aporta-nueva-energia-pero-necesita-tiempo-para-adaptarse/10881300/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Mon, 07 Dec 2026 17:05:01 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2GdK9JMY/s6/francesco-bagnaia-aprilia-raci.jpg"
+      },
+      {
+        "title": "La Yamaha de 850cc todavía carece de velocidad punta, pero muestra potencial en otras áreas",
+        "url": "https://espanol.motorsport.com/motogp/news/yamaha-850cc-todavia-carece-de-velocidad-punta-pero-muestra-potencial-en-otras-areas/10881291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Mon, 07 Dec 2026 13:45:05 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/63QaVAJ2/s6/jorge-martin-yamaha-factory-ra.jpg"
+      },
       {
         "title": "La lujosa casa de Quartararo en Andorra fue asaltada durante el GP de Valencia",
         "url": "https://espanol.motorsport.com/motogp/news/quartararo-asalto-casa-en-andorra/10880668/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
@@ -2560,30 +2584,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/YE9EDmpY/s6/raul-fernandez-trackhouse-raci.jpg"
-      },
-      {
-        "title": "KTM adopta el ducto de Aprilia y redefine su aerodinámica en la nueva MotoGP de 850 cc",
-        "url": "https://espanol.motorsport.com/motogp/news/ktm-adopta-ducto-aprilia-redefine-aerodinamica-nueva-motogp-850-cc/10879667/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Tue, 01 Dec 2026 13:49:22 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2wlKaDVY/s6/fabio-di-giannantonio-red-bull.jpg"
-      },
-      {
-        "title": "Primeras imágenes de Fabio Quartararo con la moto de 850cc de Honda en el test de Valencia",
-        "url": "https://espanol.motorsport.com/motogp/news/fabio-quartararo-debut-honda-valencia-fotos/10879622/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Tue, 01 Dec 2026 11:35:00 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6grQe8mY/s6/fabio-di-giannantonio-red-bull.jpg"
-      },
-      {
-        "title": "Primeras imágenes de Marc Márquez sobre la Ducati de 850cc en su última aparición en MotoGP",
-        "url": "https://espanol.motorsport.com/motogp/news/marc-marquez-test-ducati-850cc-valencia-fotos/10879610/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Tue, 01 Dec 2026 11:13:35 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0rVPagd0/s6/marc-marquez-ducati-team.jpg"
       }
     ]
   },
