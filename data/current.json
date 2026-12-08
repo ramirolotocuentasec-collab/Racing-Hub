@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:48:53.011474Z",
+  "updatedAt": "2026-12-08T22:09:21.592935Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2344,6 +2344,78 @@
   "news": {
     "f1": [
       {
+        "title": "McLaren confirma solicitud para intentar revertir la sanción a Norris en Abu Dhabi",
+        "url": "https://espanol.motorsport.com/f1/news/mclaren-confirma-solicitud-intentar-revertir-sancion-norris-abu-dhabi/10881657/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Tue, 08 Dec 2026 20:20:09 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YE9E8bpY/s6/lando-norris-mclaren.jpg"
+      },
+      {
+        "title": "Liam Lawson correrá en la Race of Champions 2027",
+        "url": "https://espanol.motorsport.com/f1/news/liam-lawson-correra-en-la-race-of-champions-2027/10881634/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Tue, 08 Dec 2026 18:27:06 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YpbAlrX0/s6/liam-lawson-racing-bulls-2.jpg"
+      },
+      {
+        "title": "\"Se deshicieron del viejo\": Helmut Marko responde a las críticas de Lewis Hamilton",
+        "url": "https://espanol.motorsport.com/f1/news/marko-responde-a-las-criticas-de-lewis-hamilton/10881555/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Tue, 08 Dec 2026 17:18:42 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/24vxJXz6/s6/helmut-marko-red-bull-racing.jpg"
+      },
+      {
+        "title": "Cómo el GP de Miami refuerza su identidad con la ampliación del Hard Rock Beach Club",
+        "url": "https://espanol.motorsport.com/f1/news/como-el-gp-de-miami-refuerza-identidad-con-la-ampliacion-del-hard-rock-beach-club/10881579/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Tue, 08 Dec 2026 14:56:46 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0arEJZG2/s6/hard-rock-beach-club-aerial-vi.jpg"
+      },
+      {
+        "title": "Colapinto, tras el test en Abu Dhabi: \"¡Es casi como si 2027 comenzara hoy!\"",
+        "url": "https://espanol.motorsport.com/f1/news/colapinto-pruebas-abu-dhabi-alpine/10881572/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Tue, 08 Dec 2026 14:44:18 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2Qed1Mv2/s6/franco-colapinto-alpine.jpg"
+      },
+      {
+        "title": "Red Bull lidera el test de la F1 en Abu Dhabi con Franco Colapinto en el top 10",
+        "url": "https://espanol.motorsport.com/f1/news/red-bull-lidera-test-abu-dhabi-colapinto-completa-top-10/10881567/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Tue, 08 Dec 2026 14:25:21 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6zoDZxl0/s6/isack-hadjar-red-bull-racing.jpg"
+      },
+      {
+        "title": "Audi construirá un nuevo motor para la F1 2028 en medio de su plan luchar por el título en 2030",
+        "url": "https://espanol.motorsport.com/f1/news/audi-construira-nuevo-motor-para-2028-en-medio-de-plan-luchar-por-el-titulo-en-2030/10881437/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Tue, 08 Dec 2026 13:36:37 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/68Vw13x2/s6/gabriel-bortoleto-audi-f1-team.jpg"
+      },
+      {
+        "title": "McLaren renueva su programa de jóvenes pilotos de F1 para 2027 y se aleja de la F2",
+        "url": "https://espanol.motorsport.com/f1/news/mclaren-renueva-programa-de-jovenes-pilotos-de-f1-para-2027/10881507/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Tue, 08 Dec 2026 11:52:44 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0Lde5kP0/s6/dries-van-langendonck-rodin-mo.jpg"
+      },
+      {
+        "title": "Por qué Lambiase se disculpó con Verstappen antes de su última carrera juntos en F1",
+        "url": "https://espanol.motorsport.com/f1/news/por-que-lambiase-disculpo-verstappen-ultima-carrera-juntos-f1/10881490/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Tue, 08 Dec 2026 11:25:02 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YBVjgBJY/s6/max-verstappen-red-bull-racing.jpg"
+      },
+      {
         "title": "Vasseur admite que Ferrari equivocó al centrarse en el chasis: “pagamos las consecuencias”",
         "url": "https://espanol.motorsport.com/f1/news/vasseur-admite-ferrari-equivoco-añcentrarse-chasis-pagamos-consecuencias/10881458/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Tue, 08 Dec 2026 10:01:10 +0000",
@@ -2390,81 +2462,25 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/6O7zVRW6/s6/oscar-piastri-mclaren-3.jpg"
-      },
-      {
-        "title": "\"Voy a desconectar la radio\" - Qué hubo detrás de la frustración de Leclerc por las órdenes de equipo en Ferrari",
-        "url": "https://espanol.motorsport.com/f1/news/que-hubo-detras-de-la-frustracion-de-leclerc-por-las-ordenes-en-ferrari/10881308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Mon, 07 Dec 2026 19:05:03 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/63QaROg2/s6/charles-leclerc-ferrari.jpg"
-      },
-      {
-        "title": "¿Qué hubo detrás de la tardía parada en boxes de McLaren y realmente le costó la victoria a Piastri?",
-        "url": "https://espanol.motorsport.com/f1/news/que-hubo-detras-de-parada-boxes-mclaren-victoria-piastri/10881365/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Mon, 07 Dec 2026 18:19:20 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2dEoJN3Y/s6/oscar-piastri-mclaren-3.jpg"
-      },
-      {
-        "title": "Leclerc planea mudarse a Maranello en invierno con su familia",
-        "url": "https://espanol.motorsport.com/f1/news/leclerc-planea-mudarse-a-maranello-con-familia-ferrari/10881359/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Mon, 07 Dec 2026 18:02:55 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YBVjddBY/s6/charles-leclerc-ferrari-3.jpg"
-      },
-      {
-        "title": "Fernando Alonso: El coche de F1 de Aston Martin fue \"al límite de ser inseguro\" en 2026",
-        "url": "https://espanol.motorsport.com/f1/news/alonso-coche-f1-aston-martin-limite-inseguro-2026/10881340/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Mon, 07 Dec 2026 16:59:04 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0mXyJe46/s6/fernando-alonso-aston-martin-r.jpg"
-      },
-      {
-        "title": "Y finalmente, un Gran Premio de Abu Dhabi que valió la pena mirar",
-        "url": "https://espanol.motorsport.com/f1/news/un-gran-premio-de-abu-dhabi-que-valio-la-pena-mirar/10881295/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Mon, 07 Dec 2026 14:32:23 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6b8ZJL32/s6/max-verstappen-red-bull-racing.jpg"
-      },
-      {
-        "title": "Qué pilotos participan en las pruebas de la Fórmula 1 en Abu Dhabi",
-        "url": "https://espanol.motorsport.com/f1/news/test-abu-dhabi-pilotos-colapinto/10881288/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Mon, 07 Dec 2026 13:22:03 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YpbAJdW0/s6/franco-colapinto-alpine.jpg"
-      },
-      {
-        "title": "Max Verstappen: \"No voy a tocar este coche nunca más, quizás solo para limpiarlo\"",
-        "url": "https://espanol.motorsport.com/f1/news/max-verstappen-no-voy-a-tocar-este-coche-nunca-mas/10881286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Mon, 07 Dec 2026 13:06:47 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg"
-      },
-      {
-        "title": "Por qué Carlos Sainz no puede creer que sus rivales eviten el test de neumáticos de F1 en Abu Dhabi",
-        "url": "https://espanol.motorsport.com/f1/news/por-que-carlos-sainz-no-puede-creer-que-sus-rivales-eviten-el-test-de-neumaticos-en-abu-dhabi/10881265/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Mon, 07 Dec 2026 12:07:14 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2dEoJ4wY/s6/carlos-sainz-williams-sergio-p.jpg"
-      },
-      {
-        "title": "Red Bull y McLaren \"tienen un plan\" para el cambio de equipo de Gianpiero Lambiase",
-        "url": "https://espanol.motorsport.com/f1/news/red-bull-y-mclaren-tienen-un-plan-para-gianpiero-lambiase/10881263/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Mon, 07 Dec 2026 11:53:28 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YW781gKY/s6/max-verstappen-and-gianpiero-l.jpg"
       }
     ],
     "moto": [
+      {
+        "title": "Agostini responde a Rossi y califica sus palabras como \"vulgares\"",
+        "url": "https://espanol.motorsport.com/motogp/news/agostini-responde-a-rossi-palabras-vulgares/10881608/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Tue, 08 Dec 2026 16:33:01 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2y3NmGn6/s6/giacomo-agostini.jpg"
+      },
+      {
+        "title": "La Honda 2027 presenta un complejo paquete aerodinámico delantero y un diseño radical de carenado",
+        "url": "https://espanol.motorsport.com/motogp/news/la-honda-2027-presenta-complejo-paquete-aerodinamico-delantero-y-diseno-radical-de-carenado/10881522/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Tue, 08 Dec 2026 12:40:24 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2y7Qa9p6/s6/david-alonso-team-lcr-honda.jpg"
+      },
       {
         "title": "Rossi carga contra Agostini y Márquez por la celebración del décimo título en Portimao",
         "url": "https://espanol.motorsport.com/motogp/news/rossi-carga-contra-agostini-marquez-celebracion-decimo-titulo-portimao/10881378/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
@@ -2568,22 +2584,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/6DGgZn4Y/s6/marco-bezzecchi-aprilia-racing.jpg"
-      },
-      {
-        "title": "Quartararo lidera el test de Valencia en su debut con Honda en el inicio de la era de 850cc de MotoGP",
-        "url": "https://espanol.motorsport.com/motogp/news/quartararo-lidera-test-valencia-debut-honda-inicio-era-850cc/10879727/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Tue, 01 Dec 2026 16:21:45 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6DGgZa4Y/s6/fabio-quartararo-honda-hrc.jpg"
-      },
-      {
-        "title": "Trackhouse frena la salida de Raúl Fernández hacia Ducati",
-        "url": "https://espanol.motorsport.com/motogp/news/trackhouse-frena-salida-raul-fernandez-hacia-ducati/10879686/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Tue, 01 Dec 2026 14:53:29 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YE9EDmpY/s6/raul-fernandez-trackhouse-raci.jpg"
       }
     ]
   },
