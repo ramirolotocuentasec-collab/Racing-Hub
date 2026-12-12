@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T20:00:20.662632Z",
+  "updatedAt": "2026-12-12T10:30:36.943748Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2344,6 +2344,30 @@
   "news": {
     "f1": [
       {
+        "title": "El derecho de revisión de McLaren en Abu Dhabi es rechazado por los comisarios",
+        "url": "https://espanol.motorsport.com/f1/news/mclaren-derecho-de-revision-abu-dhabi-rechazado/10882406/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 12 Dec 2026 10:03:47 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6DGgrxwY/s6/lando-norris-mclaren.jpg"
+      },
+      {
+        "title": "Colton Herta cierra la puerta a la Fórmula 1 y abraza un ‘nuevo comienzo’ con Penske en la Indy 500",
+        "url": "https://espanol.motorsport.com/indycar/news/colton-herta-cierra-puerta-formula-1-nuevo-comienzo-penske-indy-500/10882351/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Fri, 11 Dec 2026 22:51:25 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YE9E8x1Y/s6/colton-herta-java-house-grand-.jpg"
+      },
+      {
+        "title": "Steiner revela la clave de la exitosa asociación entre Max Verstappen y Gianpiero Lambiase",
+        "url": "https://espanol.motorsport.com/f1/news/steiner-revela-clave-exitosa-asociacion-verstappen-gianpiero-lambiase/10882337/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Fri, 11 Dec 2026 20:48:04 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6D1Jzww0/s6/max-verstappen-red-bull-racing-3.jpg"
+      },
+      {
         "title": "De Melbourne a Abu Dhabi: cómo Mercedes perdió su dominio ante Red Bull en la F1 2026",
         "url": "https://espanol.motorsport.com/f1/news/melbourne-abu-dhabi-como-mercedes-perdio-dominio-red-bull-f1-2026/10882311/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Fri, 11 Dec 2026 16:55:24 +0000",
@@ -2438,30 +2462,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/68VwXyD2/s6/jonathan-wheatley-aston-martin-2.jpg"
-      },
-      {
-        "title": "Las mejores campañas de F1 sin victorias",
-        "url": "https://espanol.motorsport.com/f1/news/mejores-campanas-de-f1-sin-victorias/10882036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 10 Dec 2026 15:11:41 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YpNZzmd0/s6/jenson-button-bar-006-honda-le.jpg"
-      },
-      {
-        "title": "Checo Pérez: \"Cadillac es mi último capítulo en la F1 y lo único que me importa es que sea exitoso\"",
-        "url": "https://espanol.motorsport.com/f1/news/checo-perez-cadillac-ultimo-capitulo-unico-que-me-importa-es-que-sea-exitoso/10882025/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 10 Dec 2026 13:54:35 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6Alvv7oY/s6/sergio-perez-cadillac-racing.jpg"
-      },
-      {
-        "title": "La FIA aprueba el regreso de los motores V8 a la F1 desde 2030",
-        "url": "https://espanol.motorsport.com/f1/news/fia-aprueba-regreso-motores-v8-f1-2030/10881981/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 10 Dec 2026 11:40:16 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2jED4mb0/s6/motore-v8-ferrari.jpg"
       }
     ],
     "moto": [
