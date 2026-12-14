@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:21:09.202245Z",
+  "updatedAt": "2026-12-14T06:40:48.978049Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2344,6 +2344,22 @@
   "news": {
     "f1": [
       {
+        "title": "Aston Martin rescinde el controvertido acuerdo de patrocinio con un contratista militar",
+        "url": "https://espanol.motorsport.com/f1/news/aston-martin-rescinde-el-controvertido-acuerdo-de-patrocinio-de-f1-con-un-contratista-militar/10882653/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 13 Dec 2026 19:33:47 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6x7LBRJY/s6/mari-boya-aston-martin-f1-team.jpg"
+      },
+      {
+        "title": "Por qué Lewis Hamilton se siente \"dos años y medio más joven\" mientras busca un nuevo título de F1",
+        "url": "https://espanol.motorsport.com/f1/news/por-que-lewis-hamilton-se-siente-dos-anos-y-medio-mas-joven/10882608/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 13 Dec 2026 19:05:02 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0Zq8NMR6/s6/lewis-hamilton-ferrari.jpg"
+      },
+      {
         "title": "Los 10 mejores pilotos de F1 de la década de 2010",
         "url": "https://espanol.motorsport.com/f1/news/10-mejores-pilotos-f1-decada-de-2010/10882603/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Sun, 13 Dec 2026 16:05:01 +0000",
@@ -2400,6 +2416,14 @@
         "image": "https://cdn-1.motorsport.com/images/amp/2GdKqV1Y/s6/rwanda-f1-track-for-african-gp-2.jpg"
       },
       {
+        "title": "Hamilton quiere más potencia para 2027, pero Ferrari necesita más de todo para ganar títulos",
+        "url": "https://espanol.motorsport.com/f1/news/hamilton-quiere-mas-potencia-pero-ferrari-necesita-mas-de-todo-para-ganar-titulos/10882409/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 13 Dec 2026 10:05:01 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0qgP8OwY/s6/charles-leclerc-ferrari-lewis--2.jpg"
+      },
+      {
         "title": "El prototipo de alerón trasero invertido de Haas para 2027 funcionó tan bien que se adelantó su debut",
         "url": "https://espanol.motorsport.com/f1/news/prototipo-de-aleron-trasero-invertido-haas-2027-debut-adelantado/10882497/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Sun, 13 Dec 2026 01:05:02 +0000",
@@ -2438,33 +2462,25 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/2dEo4qnY/s6/andrea-kimi-antonelli-2.jpg"
-      },
-      {
-        "title": "Por qué Lewis Hamilton no sigue a Max Verstappen y Fernando Alonso con correr fuera de la F1",
-        "url": "https://espanol.motorsport.com/f1/news/por-que-lewis-hamilton-no-sigue-a-max-verstappen-y-fernando-alonso-con-correr-fuera-de-f1/10882457/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 12 Dec 2026 14:11:26 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0rVPJJW0/s6/lewis-hamilton-ferrari.jpg"
-      },
-      {
-        "title": "Los 10 mejores pilotos de F1 de la década de 2000",
-        "url": "https://espanol.motorsport.com/f1/news/10-mejores-pilotos-f1-decada-2000/10882454/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 12 Dec 2026 14:03:25 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2GdwEeVY/s6/michael-schumacher-ferrari-fer.jpg"
-      },
-      {
-        "title": "Red Bull asume la culpa por la caída de rendimiento de Hadjar después de que fuera \"más allá de las expectativas\"",
-        "url": "https://espanol.motorsport.com/f1/news/red-bull-asume-culpa-por-caida-hadjar-despues-de-que-superara-expectativas/10882444/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Sat, 12 Dec 2026 13:34:48 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YMXb1Xn2/s6/isack-hadjar-red-bull-racing.jpg"
       }
     ],
     "moto": [
+      {
+        "title": "Repaso a todos los pilotos sustitutos en la temporada 2026 de MotoGP",
+        "url": "https://espanol.motorsport.com/motogp/news/repaso-pilotos-sustitutos-temporada-2026-motogp/10882597/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Sun, 13 Dec 2026 17:05:02 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/Y9lLDoX2/s6/cal-crutchlow-team-lcr-honda.jpg"
+      },
+      {
+        "title": "El padre de Rossi pide por la cena de paz: \"Valentino, Agostini, Márquez y yo, sin cronómetros y sin rivalidad\"",
+        "url": "https://espanol.motorsport.com/motogp/news/padre-de-rossi-cena-de-paz-valentino-agostini-marquez-yo/10882617/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Sun, 13 Dec 2026 14:35:02 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6n7ALyl0/s6/valentino-rossi-graziano-rossi.jpg"
+      },
       {
         "title": "VIDEO: Marc Márquez celebra al fin su décimo título en Cervera junto a Ducati",
         "url": "https://espanol.motorsport.com/motogp/news/video-marc-marquez-celebra-decimo-titulo-en-cervera-junto-a-ducati/10882621/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
@@ -2568,22 +2584,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/2eZxe3aY/s6/marco-bezzecchi-aprilia-racing.jpg"
-      },
-      {
-        "title": "Brad Binder ya hizo \"las paces\" con el final de su carrera en MotoGP",
-        "url": "https://espanol.motorsport.com/motogp/news/brad-binder-ya-hizo-las-paces-con-el-final-de-su-carrera-en-motogp/10881714/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Wed, 09 Dec 2026 10:02:33 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/68Vw55Q2/s6/brad-binder-red-bull-ktm-facto.jpg"
-      },
-      {
-        "title": "Agostini responde a Rossi y califica sus palabras como \"vulgares\"",
-        "url": "https://espanol.motorsport.com/motogp/news/agostini-responde-a-rossi-palabras-vulgares/10881608/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Tue, 08 Dec 2026 16:33:01 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2y3NmGn6/s6/giacomo-agostini.jpg"
       }
     ]
   },
