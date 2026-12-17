@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:55:47.055368Z",
+  "updatedAt": "2026-12-17T01:22:10.644776Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2466,6 +2466,14 @@
     ],
     "moto": [
       {
+        "title": "Domenicali elige la hazaña de Márquez por encima de la de Bulega: 51% a 49%",
+        "url": "https://espanol.motorsport.com/motogp/news/domenicali-elige-hazana-marquez-encima-bulega/10883351/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Wed, 16 Dec 2026 22:38:10 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2eZxjljY/s6/claudio-domenicali-marc-marque.jpg"
+      },
+      {
         "title": "Márquez celebra su décimo Mundial con Ducati y evita reabrir el debate de 2015",
         "url": "https://espanol.motorsport.com/motogp/news/marquez-celebra-decimo-mundial-ducati-evita-reabrir-debate-2015/10883344/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
         "published": "Wed, 16 Dec 2026 19:22:18 +0000",
@@ -2576,14 +2584,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/YXyKeQx6/s6/nicolo-bulega-vr46-racing-team.jpg"
-      },
-      {
-        "title": "¿Qué piloto tuvo más caídas durante la temporada 2026 de MotoGP?",
-        "url": "https://espanol.motorsport.com/motogp/news/piloto-con-mas-caidas-motogp-2026/10882463/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Sat, 12 Dec 2026 15:05:01 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YvKBmoZ6/s6/raul-fernandez-trackhouse-raci.jpg"
       }
     ]
   },
