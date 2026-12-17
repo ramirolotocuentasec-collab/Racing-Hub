@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:24:04.684762Z",
+  "updatedAt": "2026-12-17T22:59:47.042387Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2344,6 +2344,14 @@
   "news": {
     "f1": [
       {
+        "title": "Mercedes señaló la F1 2026 como \"nuestro año\" luego de las dificultades con el efecto suelo",
+        "url": "https://espanol.motorsport.com/f1/news/mercedes-f1-2026-nuestro-ano-dificultades-efecto-suelo/10883559/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Thu, 17 Dec 2026 19:41:27 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea.jpg"
+      },
+      {
         "title": "Comienza en Alemania el juicio por fraude contra Adrian Sutil por hiperdeportivos",
         "url": "https://espanol.motorsport.com/f1/news/comienza-alemania-juicio-fraude-contra-adrian-sutil-hiperdeportivos/10883545/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Thu, 17 Dec 2026 17:28:42 +0000",
@@ -2454,14 +2462,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/0L1NQRv2/s6/benedetto-vigna-ceo-ferrari.jpg"
-      },
-      {
-        "title": "Ferrari anuncia la fecha de presentación y nombre del coche para la F1 2027",
-        "url": "https://espanol.motorsport.com/f1/news/ferrari-anuncia-fecha-presentacion-nombre-coche-f1-2027-/10883276/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Wed, 16 Dec 2026 17:01:46 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YMdyNDV2/s6/presentazione-ferrari.jpg"
       }
     ],
     "moto": [
