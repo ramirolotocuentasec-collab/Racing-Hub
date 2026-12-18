@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:09:25.945913Z",
+  "updatedAt": "2026-12-18T19:46:50.512674Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2344,6 +2344,30 @@
   "news": {
     "f1": [
       {
+        "title": "Por qué Ferrari cree que su última mejora fue \"innecesaria\" y podría costarle caro en la F1 2027",
+        "url": "https://espanol.motorsport.com/f1/news/por-que-ferrari-ultima-mejora-innecesaria-costarle-caro-f1-2027/10883815/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Fri, 18 Dec 2026 18:05:27 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/01QNyv50/s6/lewis-hamilton-ferrari.jpg"
+      },
+      {
+        "title": "Cómo un estetoscopio médico oculto le dio a McLaren una ventaja en la era del repostaje de la F1",
+        "url": "https://espanol.motorsport.com/f1/news/como-un-estetoscopio-medico-oculto-le-dio-a-mclaren-una-ventaja-en-la-era-del-repostaje-de-la-f1/10883771/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Fri, 18 Dec 2026 16:22:25 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/68y7yBB0/s6/juan-pablo-montoya-mclaren-mp4-a10883709-b706-2.jpg"
+      },
+      {
+        "title": "Lawson nombra el coche de sus sueños y la \"trophy truck para la carretera\" que le encanta conducir",
+        "url": "https://espanol.motorsport.com/f1/news/lawson-nombra-coche-suenos-trophy-truck-encanta-conducir/10883781/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Fri, 18 Dec 2026 15:47:26 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2wlK8g8Y/s6/liam-lawson-racing-bulls-3.jpg"
+      },
+      {
         "title": "Wolff defiende a Antonelli y niega intención política en su video tras el campeonato",
         "url": "https://espanol.motorsport.com/f1/news/wolff-defiende-antonelli-niega-intencion-politica-video-tras-campeonato/10883744/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Fri, 18 Dec 2026 13:58:20 +0000",
@@ -2438,30 +2462,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/63QaRBb2/s6/charles-leclerc-ferrari.jpg"
-      },
-      {
-        "title": "Mekies: el nuevo túnel de viento de Red Bull no estará listo al inicio de 2027",
-        "url": "https://espanol.motorsport.com/f1/news/mekies-nuevo-tunel-viento-red-bull-no-estara-listo-inicio-2027/10883516/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 17 Dec 2026 15:43:04 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/G2e4qnl0/s6/red-bull-laurent-mekies-gibt-zeitplan-update-zu-neuem-windkanal-26121707.jpg"
-      },
-      {
-        "title": "El SF-27 de Ferrari ha superado los crash test de la FIA, el chasis ya ha sido homologado",
-        "url": "https://espanol.motorsport.com/f1/news/sf-27-ferrari-superado-crash-test-fia-chasis-homologado/10883512/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 17 Dec 2026 15:23:15 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/25dL57x0/s6/lewis-hamilton-ferrari-2.jpg"
-      },
-      {
-        "title": "¿Será realmente una temporada perdida para Audi la de F1 2027?",
-        "url": "https://espanol.motorsport.com/f1/news/sera-una-temporada-perdida-f1-2027-audi/10883505/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 17 Dec 2026 14:47:34 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0arEJmw2/s6/freddie-slater-audi-f1-team.jpg"
       }
     ],
     "moto": [
@@ -2587,5 +2587,7 @@
       }
     ]
   },
-  "errors": []
+  "errors": [
+    "MotoGP: HTTPError: HTTP Error 401: Unauthorized"
+  ]
 }
