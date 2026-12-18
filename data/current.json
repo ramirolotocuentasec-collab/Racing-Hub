@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:46:50.512674Z",
+  "updatedAt": "2026-12-18T23:11:19.165057Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2587,7 +2587,5 @@
       }
     ]
   },
-  "errors": [
-    "MotoGP: HTTPError: HTTP Error 401: Unauthorized"
-  ]
+  "errors": []
 }
