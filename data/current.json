@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:31:47.509372Z",
+  "updatedAt": "2026-12-19T18:49:43.895264Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2344,6 +2344,14 @@
   "news": {
     "f1": [
       {
+        "title": "La estrella de \"Emily en París\" Lily Collins dijo que las hot laps con Sergio Pérez la dejaron \"casi vomitando\"",
+        "url": "https://espanol.motorsport.com/f1/news/emily-en-paris-lily-collins-hot-laps-sergio-perez-dejaron-casi-vomitando/10883959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 19 Dec 2026 15:52:59 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YBVokJnY/s6/lily-collins-sergio-perez-cadi-a10883912-b708-2.jpg"
+      },
+      {
         "title": "Antonelli desata la pasión en Imola y celebra su título mundial ante 20.000 aficionados",
         "url": "https://espanol.motorsport.com/f1/news/antonelli-desata-pasion-imola-celebra-titulo-mundial-20000-aficionados/10883928/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Sat, 19 Dec 2026 13:13:18 +0000",
@@ -2454,17 +2462,17 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/6lmdloK0/s6/matteo-togninalli-ferrari-head-2.jpg"
-      },
-      {
-        "title": "Mercedes señaló la F1 2026 como \"nuestro año\" luego de las dificultades con el efecto suelo",
-        "url": "https://espanol.motorsport.com/f1/news/mercedes-f1-2026-nuestro-ano-dificultades-efecto-suelo/10883559/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 17 Dec 2026 19:41:27 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea.jpg"
       }
     ],
     "moto": [
+      {
+        "title": "Alex Rins habla sobre el desgaste mental de sus difíciles años en Yamaha en MotoGP",
+        "url": "https://espanol.motorsport.com/motogp/news/alex-rins-desgaste-mental-dificiles-anos-yamaha-motogp/10883931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Sat, 19 Dec 2026 15:48:31 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YK15Njz0/s6/alex-rins-yamaha-factory-racin.jpg"
+      },
       {
         "title": "Bulega: “A Márquez le pediría 200 consejos, hasta a qué hora duerme”",
         "url": "https://espanol.motorsport.com/motogp/news/bulega-marquez-pediria-200-consejos-hasta-que-hora-duerme/10883922/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
@@ -2576,14 +2584,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/6x7L7RmY/s6/diogo-moreira-team-lcr-honda.jpg"
-      },
-      {
-        "title": "Jorge Lorenzo responde a Valentino Rossi: \"En 2015 fui mejor que él y merecí ganar el título\"",
-        "url": "https://espanol.motorsport.com/motogp/news/jorge-lorenzo-responde-a-valentino-rossi-en-2015-fui-mejor-que-el-y-mereci-el-titulo/10882908/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Tue, 15 Dec 2026 09:57:08 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2d1v47eY/s6/valentino-rossi-y-jorge-lorenz.jpg"
       }
     ]
   },
