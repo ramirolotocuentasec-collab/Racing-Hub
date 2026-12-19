@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:21:10.503399Z",
+  "updatedAt": "2026-12-19T08:26:36.557543Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2344,6 +2344,14 @@
   "news": {
     "f1": [
       {
+        "title": "Cadillac abre una fábrica para los motores V8 de F1 de 2030",
+        "url": "https://espanol.motorsport.com/f1/news/cadillac-abre-fabrica-motores-v8-f1-2030/10883845/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 19 Dec 2026 06:16:44 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg"
+      },
+      {
         "title": "Por qué Ferrari cree que su última mejora fue \"innecesaria\" y podría costarle caro en la F1 2027",
         "url": "https://espanol.motorsport.com/f1/news/por-que-ferrari-ultima-mejora-innecesaria-costarle-caro-f1-2027/10883815/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Fri, 18 Dec 2026 18:05:27 +0000",
@@ -2454,14 +2462,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/YW781gKY/s6/verstappen-y-lambiase-3.jpg"
-      },
-      {
-        "title": "Ferrari admite que el segundo puesto no basta y pide recuperar la armonía interna",
-        "url": "https://espanol.motorsport.com/f1/news/ferrari-admite-segundo-puesto-no-basta-pide-recuperar-armonia-interna/10883494/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 17 Dec 2026 16:29:00 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/63QaRBb2/s6/charles-leclerc-ferrari.jpg"
       }
     ],
     "moto": [
