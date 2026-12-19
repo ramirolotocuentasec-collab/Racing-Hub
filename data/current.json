@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:26:36.557543Z",
+  "updatedAt": "2026-12-19T14:31:47.509372Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2344,6 +2344,30 @@
   "news": {
     "f1": [
       {
+        "title": "Antonelli desata la pasión en Imola y celebra su título mundial ante 20.000 aficionados",
+        "url": "https://espanol.motorsport.com/f1/news/antonelli-desata-pasion-imola-celebra-titulo-mundial-20000-aficionados/10883928/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 19 Dec 2026 13:13:18 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YE9EkvwY/s6/andrea-kimi-antonelli-saluta-i.jpg"
+      },
+      {
+        "title": "Eddie Irvine ve rasgos de Michael Schumacher en Max Verstappen: \"Un monstruo en cada vuelta\"",
+        "url": "https://espanol.motorsport.com/f1/news/eddie-irvine-rasgos-michael-schumacher-verstappen-monstruo-cada-vuelta/10883925/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 19 Dec 2026 13:00:28 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YBVjdDKY/s6/max-verstappen-red-bull-racing-3.jpg"
+      },
+      {
+        "title": "Red Bull suma otro talento neerlandés a su programa junior de F1",
+        "url": "https://espanol.motorsport.com/f1/news/red-bull-suma-otro-talento-neerlandes-programa-junior-f1/10883820/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 19 Dec 2026 12:40:15 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0R7Bkgr2/s6/kasper-schormans-red-bull-juni.jpg"
+      },
+      {
         "title": "Cadillac abre una fábrica para los motores V8 de F1 de 2030",
         "url": "https://espanol.motorsport.com/f1/news/cadillac-abre-fabrica-motores-v8-f1-2030/10883845/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Sat, 19 Dec 2026 06:16:44 +0000",
@@ -2438,33 +2462,25 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea.jpg"
-      },
-      {
-        "title": "Comienza en Alemania el juicio por fraude contra Adrian Sutil por hiperdeportivos",
-        "url": "https://espanol.motorsport.com/f1/news/comienza-alemania-juicio-fraude-contra-adrian-sutil-hiperdeportivos/10883545/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 17 Dec 2026 17:28:42 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/27vzZB30/s6/adrian-sutil-3.jpg"
-      },
-      {
-        "title": "Dentro del intrigante almuerzo navideño de Ferrari mientras se intensifica la búsqueda de jefe de equipo de F1",
-        "url": "https://espanol.motorsport.com/f1/news/dentro-del-intrigante-almuerzo-navideno-ferrari-f1/10883467/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 17 Dec 2026 17:24:37 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YP74kXG2/s6/scuderia-ferrari-lunch.jpg"
-      },
-      {
-        "title": "Max Verstappen se emociona hasta las lágrimas con un video de despedida de Gianpiero Lambiase",
-        "url": "https://espanol.motorsport.com/f1/news/max-verstappen-se-emociona-hasta-las-lagrimas-cdespedida-de-gianpiero-lambiase/10883542/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 17 Dec 2026 17:21:51 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YW781gKY/s6/verstappen-y-lambiase-3.jpg"
       }
     ],
     "moto": [
+      {
+        "title": "Bulega: “A Márquez le pediría 200 consejos, hasta a qué hora duerme”",
+        "url": "https://espanol.motorsport.com/motogp/news/bulega-marquez-pediria-200-consejos-hasta-que-hora-duerme/10883922/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Sat, 19 Dec 2026 12:49:54 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/01QNDyo0/s6/nicolo-bulega-marc-marquez.jpg"
+      },
+      {
+        "title": "Dall'Igna celebra el 102: la remontada clave de Ducati y Márquez en MotoGP",
+        "url": "https://espanol.motorsport.com/motogp/news/dalligna-celebra-102-remontada-clave-ducati-marquez-motogp/10883919/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Sat, 19 Dec 2026 12:37:21 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/27NoV4x0/s6/ducati-campioni-in-festa-2026-2.jpg"
+      },
       {
         "title": "Graziano Rossi pide a Valentino superar la rivalidad con Márquez y reconocer su grandeza",
         "url": "https://espanol.motorsport.com/motogp/news/graziano-rossi-pide-valentino-superar-rivalidad-marquez-reconocer-grandeza/10883754/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
@@ -2568,22 +2584,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/2d1v47eY/s6/valentino-rossi-y-jorge-lorenz.jpg"
-      },
-      {
-        "title": "Ducati elige a Raúl Fernández para reemplazar a Marc Márquez en el MotoGP 2027",
-        "url": "https://espanol.motorsport.com/motogp/news/ducati-elige-raul-fernandez-para-reemplazar-a-marc-marquez/10882755/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Mon, 14 Dec 2026 15:05:09 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/24QeLoNY/s6/marc-marquez-ducati-team-raul-.jpg"
-      },
-      {
-        "title": "MotoGP introducirá un paddock exclusivo desde 2027, separado de Moto2 y Moto3",
-        "url": "https://espanol.motorsport.com/motogp/news/motogp-paddock-exclusivo-desde-2027-separado-de-moto2-y-moto3/10882714/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Mon, 14 Dec 2026 10:18:03 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6xEwWMm0/s6/paddock.jpg"
       }
     ]
   },
