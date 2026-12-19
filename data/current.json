@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:49:43.895264Z",
+  "updatedAt": "2026-12-19T21:48:48.613262Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2344,6 +2344,22 @@
   "news": {
     "f1": [
       {
+        "title": "El fenómeno Kimi Antonelli llena Imola y desafía el histórico feudo Ferrari",
+        "url": "https://espanol.motorsport.com/f1/news/fenomeno-kimi-antonelli-llena-imola-desafia-historico-feudo-ferrari/10883982/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 19 Dec 2026 21:41:45 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YBVjNk8Y/s6/andrea-kimi-antonelli-saluta-i.jpg"
+      },
+      {
+        "title": "Antonelli se emociona en Imola ante 20.000 aficionados: “Se me cayó una lagrimita”",
+        "url": "https://espanol.motorsport.com/f1/news/antonelli-emocion-imola-escapo-lagrima-celebracion-mundial/10883962/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 19 Dec 2026 19:53:57 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/Y9lN13G2/s6/festa-from-here-per-andrea-kim-2.jpg"
+      },
+      {
         "title": "La estrella de \"Emily en París\" Lily Collins dijo que las hot laps con Sergio Pérez la dejaron \"casi vomitando\"",
         "url": "https://espanol.motorsport.com/f1/news/emily-en-paris-lily-collins-hot-laps-sergio-perez-dejaron-casi-vomitando/10883959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Sat, 19 Dec 2026 15:52:59 +0000",
@@ -2446,25 +2462,17 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/2Qedk3J2/s6/jack-doohan-vantelin-team-tom-.jpg"
-      },
-      {
-        "title": "Fred Vasseur rompe su silencio tras su salida de Ferrari con un mensaje a los Tifosi",
-        "url": "https://espanol.motorsport.com/f1/news/vasseur-rompe-silencio-tras-salida-ferrari-mensaje-tifosi-f1/10883700/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Fri, 18 Dec 2026 11:55:06 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YN7vBdV6/s6/frederic-vasseur-ferrari-3.jpg"
-      },
-      {
-        "title": "Ingeniero clave de Ferrari F1 Matteo Togninalli también deja Maranello",
-        "url": "https://espanol.motorsport.com/f1/news/ingeniero-clave-ferrari-f1-matteo-togninalli-deja-maranello/10883654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Fri, 18 Dec 2026 09:38:02 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6lmdloK0/s6/matteo-togninalli-ferrari-head-2.jpg"
       }
     ],
     "moto": [
+      {
+        "title": "Rossi ve a Bezzecchi, Bagnaia y Acosta entre los favoritos al Mundial de MotoGP 2027",
+        "url": "https://espanol.motorsport.com/motogp/news/rossi-ve-bezzecchi-bagnaia-acosta-favoritos-mundial-motogp-2027-/10883978/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Sat, 19 Dec 2026 20:13:31 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2jEAKGg0/s6/46-team-wrt-bmw-m4-gt3-evo-val.jpg"
+      },
       {
         "title": "Alex Rins habla sobre el desgaste mental de sus difíciles años en Yamaha en MotoGP",
         "url": "https://espanol.motorsport.com/motogp/news/alex-rins-desgaste-mental-dificiles-anos-yamaha-motogp/10883931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
@@ -2576,16 +2584,10 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/0Zq8e4d6/s6/pirelli-detail.jpg"
-      },
-      {
-        "title": "Por qué Diogo Moreira no siente presión por convertirse en compañero de Fabio Quartararo",
-        "url": "https://espanol.motorsport.com/motogp/news/diogo-moreira-no-siente-presion-por-convertirse-en-companero-de-fabio-quartararo/10882948/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Tue, 15 Dec 2026 12:20:34 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6x7L7RmY/s6/diogo-moreira-team-lcr-honda.jpg"
       }
     ]
   },
-  "errors": []
+  "errors": [
+    "MotoGP: HTTPError: HTTP Error 401: Unauthorized"
+  ]
 }
