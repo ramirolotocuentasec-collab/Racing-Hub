@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:06:41.859571Z",
+  "updatedAt": "2026-12-20T20:04:17.970399Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2344,6 +2344,30 @@
   "news": {
     "f1": [
       {
+        "title": "Irvine atribuye el éxito de Schumacher al talento y califica de \"tonterías \" su ética de trabajo",
+        "url": "https://espanol.motorsport.com/f1/news/irvine-atribuye-exito-schumacher-talento-califica-tonterias-etica-trabajo/10884101/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 20 Dec 2026 19:24:20 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YMdLRRl2/s6/eddie-irvine-2nd-position-mich-a10884031-b708-2.jpg"
+      },
+      {
+        "title": "Piastri no espera que el McLaren 2027 resuelva solo sus problemas",
+        "url": "https://espanol.motorsport.com/f1/news/piastri-no-espera-mclaren-2027-resuelva-problemas/10884093/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 20 Dec 2026 17:10:32 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2dEoJN3Y/s6/oscar-piastri-mclaren-3.jpg"
+      },
+      {
+        "title": "Ferrari fija sus claves para la F1 2027: las tres cosas que deben cambiar",
+        "url": "https://espanol.motorsport.com/f1/news/ferrari-fija-claves-f1-2027-tres-cosas-deben-cambiar/10884090/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 20 Dec 2026 16:21:59 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/63QaDqb2/s6/lewis-hamilton-ferrari-charles.jpg"
+      },
+      {
         "title": "Test de pretemporada 2027 de Fórmula 1: todas las fechas, detalles e información clave",
         "url": "https://espanol.motorsport.com/f1/news/test-pretemporada-2027-formula-1-fechas-detalles-informacion-clave/10884073/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Sun, 20 Dec 2026 13:53:14 +0000",
@@ -2438,30 +2462,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg"
-      },
-      {
-        "title": "Por qué Ferrari cree que su última mejora fue \"innecesaria\" y podría costarle caro en la F1 2027",
-        "url": "https://espanol.motorsport.com/f1/news/por-que-ferrari-ultima-mejora-innecesaria-costarle-caro-f1-2027/10883815/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Fri, 18 Dec 2026 18:05:27 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/01QNyv50/s6/lewis-hamilton-ferrari.jpg"
-      },
-      {
-        "title": "Cómo un estetoscopio médico oculto le dio a McLaren una ventaja en la era del repostaje de la F1",
-        "url": "https://espanol.motorsport.com/f1/news/como-un-estetoscopio-medico-oculto-le-dio-a-mclaren-una-ventaja-en-la-era-del-repostaje-de-la-f1/10883771/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Fri, 18 Dec 2026 16:22:25 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/68y7yBB0/s6/juan-pablo-montoya-mclaren-mp4-a10883709-b706-2.jpg"
-      },
-      {
-        "title": "Lawson nombra el coche de sus sueños y la \"trophy truck para la carretera\" que le encanta conducir",
-        "url": "https://espanol.motorsport.com/f1/news/lawson-nombra-coche-suenos-trophy-truck-encanta-conducir/10883781/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Fri, 18 Dec 2026 15:47:26 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2wlK8g8Y/s6/liam-lawson-racing-bulls-3.jpg"
       }
     ],
     "moto": [
