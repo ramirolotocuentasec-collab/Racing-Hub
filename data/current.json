@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:41:11.669158Z",
+  "updatedAt": "2026-12-23T20:56:26.445754Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2344,6 +2344,14 @@
   "news": {
     "f1": [
       {
+        "title": "McLaren alarga el MCL41 y ajusta el cambio para recuperar rendimiento en el F1 de 2027",
+        "url": "https://espanol.motorsport.com/f1/news/mclaren-alarga-mcl41-ajusta-cambio-recuperar-rendimiento-f1-2027/10884622/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Wed, 23 Dec 2026 15:41:18 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0mXyJoA6/s6/lando-norris-mclaren.jpg"
+      },
+      {
         "title": "Balance 2026: ¿fracaso reglamentario o una temporada mejor de lo que pareció?",
         "url": "https://espanol.motorsport.com/f1/news/balance-f1-2026-temporada-buena-o-mala-analisis/10884625/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Wed, 23 Dec 2026 14:32:41 +0000",
@@ -2454,17 +2462,25 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/YE9wGvDY/s6/oscar-piastri-mclaren.jpg"
-      },
-      {
-        "title": "El factor clave detrás de la mejor temporada de F1 de Racing Bulls en 2026",
-        "url": "https://espanol.motorsport.com/f1/news/analisis-factor-clave-detras-mejor-temporada-racing-bulls-f1/10884189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Mon, 21 Dec 2026 17:03:08 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YE9wLbKY/s6/arvid-lindblad-racing-bulls-li.jpg"
       }
     ],
     "moto": [
+      {
+        "title": "El manager de Jorge Martín cree que puede repetir los éxitos de Aprilia en Yamaha",
+        "url": "https://espanol.motorsport.com/motogp/news/manager-jorge-martin-puede-repetir-exitos-aprilia-yamaha/10884647/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Wed, 23 Dec 2026 17:49:48 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0k7aq3A0/s6/albert-valera-jorge-martin.jpg"
+      },
+      {
+        "title": "Trackhouse ficha al campeón de Moto2 Manu González para completar la parrilla de MotoGP 2027",
+        "url": "https://espanol.motorsport.com/motogp/news/trackhouse-ficha-campeon-moto2-manu-gonzalez-motogp-2027/10884652/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Wed, 23 Dec 2026 15:48:16 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0rVP4mP0/s6/86880f90a4772a9754cfc76f93e73f.jpg"
+      },
       {
         "title": "La era 1000cc se despide de MotoGP: velocidad récord, riesgo y emoción al límite",
         "url": "https://espanol.motorsport.com/motogp/news/era-1000cc-despide-motogp-velocidad-record-riesgo-emocion-limite/10884615/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
@@ -2568,24 +2584,10 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/68Vw5AV2/s6/pedro-acosta-red-bull-ktm-fact.jpg"
-      },
-      {
-        "title": "Gigi Dall'Igna da la bienvenida a Raúl Fernández a Ducati: \"Tiene potencial para hacer historia\"",
-        "url": "https://espanol.motorsport.com/motogp/news/gigi-dalligna-da-bienvenida-a-raul-fernandez-a-ducati-puede-hacer-historia/10883462/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Thu, 17 Dec 2026 17:23:26 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6O7zZGO6/s6/raul-fernandez-trackhouse-raci.jpg"
-      },
-      {
-        "title": "Ducati confirma a Raúl Fernández para el lugar de Marc Márquez en el MotoGP 2027",
-        "url": "https://espanol.motorsport.com/motogp/news/ducati-confirma-a-raul-fernandez-por-marc-marquez-en-2027/10883458/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Thu, 17 Dec 2026 15:18:58 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2dEo7owY/s6/marc-marquez-ducati-team-ai-og.jpg"
       }
     ]
   },
-  "errors": []
+  "errors": [
+    "MotoGP: HTTPError: HTTP Error 401: Unauthorized"
+  ]
 }
