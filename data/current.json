@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:12:05.493171Z",
+  "updatedAt": "2026-12-25T20:41:00.236335Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2344,6 +2344,14 @@
   "news": {
     "f1": [
       {
+        "title": "Resumen de la F1 2026: el inicio de pesadilla de Aston Martin en su asociación con Honda",
+        "url": "https://espanol.motorsport.com/f1/news/resumen-f1-2026-inicio-pesadilla-aston-martin-asociacion-honda/10884952/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Fri, 25 Dec 2026 18:27:11 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2Qe8xBN2/s6/fernando-alonso-aston-martin-r.jpg"
+      },
+      {
         "title": "Piastri admite que afrontó su mayor adaptación en F1 con los coches de 2026",
         "url": "https://espanol.motorsport.com/f1/news/piastri-admite-afronto-mayor-adaptacion-f1-coches-2026/10884939/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Fri, 25 Dec 2026 14:38:37 +0000",
@@ -2454,17 +2462,17 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/25dLdEQ0/s6/race-start.jpg"
-      },
-      {
-        "title": "McLaren alarga el MCL41 y ajusta el cambio para recuperar rendimiento en el F1 de 2027",
-        "url": "https://espanol.motorsport.com/f1/news/mclaren-alarga-mcl41-ajusta-cambio-recuperar-rendimiento-f1-2027/10884622/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Wed, 23 Dec 2026 15:41:18 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0mXyJoA6/s6/lando-norris-mclaren.jpg"
       }
     ],
     "moto": [
+      {
+        "title": "Los campeones que ganaron en MotoGP con más de un constructor",
+        "url": "https://espanol.motorsport.com/motogp/news/campeones-ganaron-motogp-con-mas-de-un-constructor/10884945/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Fri, 25 Dec 2026 17:05:53 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/24Qeqx5Y/s6/i-campioni-di-motogp.jpg"
+      },
       {
         "title": "Del título de 2021 a la frustración: la ruptura de Quartararo con Yamaha",
         "url": "https://espanol.motorsport.com/motogp/news/del-titulo-2021-frustracion-ruptura-quartararo-yamaha/10884936/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
@@ -2576,14 +2584,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/YK15Njz0/s6/alex-rins-yamaha-factory-racin.jpg"
-      },
-      {
-        "title": "Bulega: “A Márquez le pediría 200 consejos, hasta a qué hora duerme”",
-        "url": "https://espanol.motorsport.com/motogp/news/bulega-marquez-pediria-200-consejos-hasta-que-hora-duerme/10883922/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Sat, 19 Dec 2026 12:49:54 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/01QNDyo0/s6/nicolo-bulega-marc-marquez.jpg"
       }
     ]
   },
