@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:39:06.202080Z",
+  "updatedAt": "2026-12-25T00:50:33.724913Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2344,6 +2344,14 @@
   "news": {
     "f1": [
       {
+        "title": "Collins: rivales de Red Bull jugaron bien políticamente por mejoras de motor",
+        "url": "https://espanol.motorsport.com/f1/news/collins-rivales-red-bull-jugaron-bien-politicamente-mejoras-motor/10884867/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Thu, 24 Dec 2026 20:51:10 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/25dLGwM0/s6/max-verstappen-red-bull-racing-a10884769-b707-2.jpg"
+      },
+      {
         "title": "Resumen de la F1 2026: Cadillac se queda atascado tras un debut respetable con Sergio Pérez",
         "url": "https://espanol.motorsport.com/f1/news/resumen-f1-2026-cadillac-queda-atascado-debut-respetable-sergio-perez/10884865/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Thu, 24 Dec 2026 20:20:11 +0000",
@@ -2454,14 +2462,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/6DGgrlDY/s6/oliver-bearman-haas-f1-team.jpg"
-      },
-      {
-        "title": "Lista oficial de inscritos de la F1 2027: ¿qué novedades hay?",
-        "url": "https://espanol.motorsport.com/f1/news/lista-oficial-inscritos-f1-2027-numeros-pilotos-equipos/10884577/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Wed, 23 Dec 2026 12:42:50 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2wlK8GbY/s6/andrea-kimi-antonelli-mercedes.jpg"
       }
     ],
     "moto": [
