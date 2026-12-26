@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:51:54.734219Z",
+  "updatedAt": "2026-12-26T18:44:07.047771Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2344,6 +2344,14 @@
   "news": {
     "f1": [
       {
+        "title": "Sergio Pérez revela la magnitud de las carencias de infraestructura de Cadillac F1",
+        "url": "https://espanol.motorsport.com/f1/news/sergio-perez-revela-magnitud-carencias-infraestructura-cadillac-f1-/10885063/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 26 Dec 2026 15:17:26 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YK154L80/s6/sergio-perez-cadillac-racing.jpg"
+      },
+      {
         "title": "“No los menospreciaba”; cómo la amabilidad de Vettel con Renault inspiró a Daniel Ricciardo",
         "url": "https://espanol.motorsport.com/f1/news/no-los-menospreciaba-como-amabilidad-vettel-inspiro-daniel-ricciardo/10885041/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Sat, 26 Dec 2026 13:38:32 +0000",
@@ -2454,17 +2462,41 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/0ZR9Q3b0/s6/christian-horner-3.jpg"
-      },
-      {
-        "title": "Pausa invernal de la Fórmula 1: lo que los equipos pueden hacer y lo que está prohibido",
-        "url": "https://espanol.motorsport.com/f1/news/pausa-invernal-formula-1-lo-que-equipos-pueden-hacer-lo-que-esta-prohibido/10884843/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 24 Dec 2026 15:57:42 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/901Dkr56/s6/formel-1-winterpause-was-die-teams-duerfen-und-was-verboten-ist-26121304.jpg"
       }
     ],
     "moto": [
+      {
+        "title": "¿Un equipo propio de MotoGP en el futuro? Así reacciona Marc Márquez a las especulaciones",
+        "url": "https://espanol.motorsport.com/motogp/news/equipo-propio-motogp-futuro-asi-reacciona-marc-marquez-especulaciones/10885072/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Sat, 26 Dec 2026 16:52:55 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2dEoeg5Y/s6/marc-marquez-ducati-team.jpg"
+      },
+      {
+        "title": "¿Cuánto mejoraron las motos de 1000cc de MotoGP entre 2012 y 2026?",
+        "url": "https://espanol.motorsport.com/motogp/news/cuanto-mejoraron-motos-1000cc-motogp-2012-2026/10885059/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Sat, 26 Dec 2026 15:08:22 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0qgKao8Y/s6/raul-fernandez-trackhouse-raci.jpg"
+      },
+      {
+        "title": "Raúl Fernández: de pensar en el retiro a reemplazar a Marc Márquez en Ducati",
+        "url": "https://espanol.motorsport.com/motogp/news/raul-fernandez-moto2-piloto-oficial-ducati-motogp-2027/10885049/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Sat, 26 Dec 2026 14:58:33 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YP74Zvj2/s6/raul-fernandez-trackhouse-raci.jpg"
+      },
+      {
+        "title": "Jarvis revive Sepang 2015: Rossi provocó a Márquez y la tensión eclipsó el éxito de Yamaha",
+        "url": "https://espanol.motorsport.com/motogp/news/jarvis-revive-sepang-2015-rossi-provoco-marquez-tension-eclipso-exito-yamaha/10884942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Sat, 26 Dec 2026 13:51:40 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6gpVqEb0/s6/valentino-rossi-yamaha-factory.jpg"
+      },
       {
         "title": "Solo tres slicks para 2027: qué hay detrás del plan de Pirelli para MotoGP",
         "url": "https://espanol.motorsport.com/motogp/news/solo-tres-slicks-2027-que-hay-detras-plan-pirelli-motogp/10884954/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
@@ -2552,38 +2584,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/6grQe8mY/s6/fabio-di-giannantonio-red-bull.jpg"
-      },
-      {
-        "title": "Por qué Aprilia podría terminar arrepintiéndose por dejar ir a Raúl Fernández a Ducati",
-        "url": "https://espanol.motorsport.com/motogp/news/por-que-aprilia-podria-arrepentirse-de-haber-dejado-ir-a-raul-fernandez/10884175/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Mon, 21 Dec 2026 11:30:42 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YBVjNv8Y/s6/raul-fernandez-meta-valencia-2.jpg"
-      },
-      {
-        "title": "Tardozzi confía en que Ducati impulse el potencial de Raúl Fernández en MotoGP",
-        "url": "https://espanol.motorsport.com/motogp/news/tardozzi-confia-ducati-impulse-potencial-raul-fernandez-motogp/10884080/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Sun, 20 Dec 2026 14:13:50 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YEQRayLY/s6/davide-tardozzi-ducati-team.jpg"
-      },
-      {
-        "title": "Dentro de las salas de ingeniería donde se toman las decisiones de Ducati en MotoGP",
-        "url": "https://espanol.motorsport.com/motogp/news/dentro-salas-ingenieria-donde-toman-decisiones-ducati-motogp/10884076/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Sun, 20 Dec 2026 14:07:18 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6DGgwaKY/s6/ducati-lenovo-workshop-2.jpg"
-      },
-      {
-        "title": "Rossi ve a Bezzecchi, Bagnaia y Acosta entre los favoritos al Mundial de MotoGP 2027",
-        "url": "https://espanol.motorsport.com/motogp/news/rossi-ve-bezzecchi-bagnaia-acosta-favoritos-mundial-motogp-2027-/10883978/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Sat, 19 Dec 2026 20:13:31 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/2jEAKGg0/s6/46-team-wrt-bmw-m4-gt3-evo-val.jpg"
       }
     ]
   },
