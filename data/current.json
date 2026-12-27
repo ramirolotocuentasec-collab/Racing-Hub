@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:39:31.977936Z",
+  "updatedAt": "2026-12-27T20:07:09.840134Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2344,6 +2344,22 @@
   "news": {
     "f1": [
       {
+        "title": "Resumen de la F1 2026: la sólida aunque poco espectacular temporada de debut de Audi",
+        "url": "https://espanol.motorsport.com/f1/news/resumen-f1-2026-solida-aunque-poco-espectacular-temporada-debut-audi/10885192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 27 Dec 2026 17:37:06 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2QedeE32/s6/gabriel-bortoleto-audi.jpg"
+      },
+      {
+        "title": "Los pilotos de F1 comparten sus reuniones y regalos navideños",
+        "url": "https://espanol.motorsport.com/f1/news/pilotos-f1-comparten-reuniones-regalos-navidenos/10885187/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sun, 27 Dec 2026 16:22:10 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YMXbk9l2/s6/carlos-sainz.jpg"
+      },
+      {
         "title": "Kimi Antonelli es el campeón mundial de Fórmula 1 más joven, pero no el que más rápido lo obtuvo",
         "url": "https://espanol.motorsport.com/f1/news/antonelli-campeon-mundial-formula-1-mas-joven-no-el-que-mas-rapido-obtuvo/10885156/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Sun, 27 Dec 2026 13:41:33 +0000",
@@ -2446,25 +2462,17 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/6DGgwbxY/s6/oscar-piastri-mclaren.jpg"
-      },
-      {
-        "title": "El \"Rat Pack\": lo que sigue uniendo hasta hoy a expilotos de Fórmula 1",
-        "url": "https://espanol.motorsport.com/f1/news/rat-pack-sigue-uniendo-hasta-hoy-expilotos-formula-1/10884934/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Fri, 25 Dec 2026 13:57:13 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/B6b4lN32/s6/das-rat-pack-der-formel-1-eine-weihnachtstradition-seit-fast-40-jahren-26122403.jpg"
-      },
-      {
-        "title": "La FIA reflexiona sobre las reglas de F1 2026: \"Mucho más complejas de lo que nos gustaría\"",
-        "url": "https://espanol.motorsport.com/f1/news/fia-reflexiona-reglas-f1-2026-mucho-mas-complejas-nos-gustaria/10884931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Fri, 25 Dec 2026 13:43:32 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YE9EQnLY/s6/start-action-4.jpg"
       }
     ],
     "moto": [
+      {
+        "title": "Diogo Moreira presenta sus disculpas tras su accidente",
+        "url": "https://espanol.motorsport.com/motogp/news/diogo-moreira-presenta-disculpas-tras-su-accidente/10885182/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Sun, 27 Dec 2026 15:43:56 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/6x7L54JY/s6/diogo-moreira-team-lcr-honda.jpg"
+      },
       {
         "title": "Diogo Moreira sufre un accidente en Lleida tras dar positivo en un test de alcoholemia",
         "url": "https://espanol.motorsport.com/motogp/news/diogo-moreira-sufre-accidente-lleida-tras-dar-positivo-test-alcoholemia/10885150/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
@@ -2576,14 +2584,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/0R7BNeV2/s6/motogp-hero-walk.jpg"
-      },
-      {
-        "title": "MotoGP registra un ligero descenso de asistencia en los circuitos en 2026",
-        "url": "https://espanol.motorsport.com/motogp/news/motogp-registra-descenso-asistencia-en-circuitos-2026/10884404/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Tue, 22 Dec 2026 15:42:16 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/J0r47wOY/s6/motogp-zuschauerzahlen-2026-rueckgang-in-oesterreich-ungarn-tschechien-26121202.jpg"
       }
     ]
   },
