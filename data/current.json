@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:39:51.226881Z",
+  "updatedAt": "2026-12-30T22:58:40.098518Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2344,6 +2344,14 @@
   "news": {
     "f1": [
       {
+        "title": "Resumen de la F1 2026: Racing Bulls lidera la zona media en la mejor temporada de su historia",
+        "url": "https://espanol.motorsport.com/f1/news/resumen-f1-2026-racing-bulls-lidera-zona-media-mejor-temporada/10885646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Wed, 30 Dec 2026 18:22:40 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2GdwM91Y/s6/arvid-lindblad-racing-bulls-al.jpg"
+      },
+      {
         "title": "Qué regaló Lewis Hamilton al personal de Ferrari por Navidad: un gesto de 120.000 dólares",
         "url": "https://espanol.motorsport.com/f1/news/lewis-hamilton-regalo-navidad-2026-personal-ferrari-f1/10885621/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Wed, 30 Dec 2026 16:25:00 +0000",
@@ -2454,14 +2462,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/YpbAlpj0/s6/la-bandera-nacional-de-malasia-3.jpg"
-      },
-      {
-        "title": "Verstappen supera a Antonelli y es elegido el mejor piloto de la F1 2026 por los jefes de equipo",
-        "url": "https://espanol.motorsport.com/f1/news/max-verstappen-piloto-del-ano-2026-jefes-de-equipo-f1/10885442/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Tue, 29 Dec 2026 13:20:42 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YMXbjPl2/s6/max-verstappen-red-bull-racing.jpg"
       }
     ],
     "moto": [
