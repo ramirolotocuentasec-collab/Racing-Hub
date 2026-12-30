@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:10:16.146557Z",
+  "updatedAt": "2026-12-30T02:48:30.214252Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2466,6 +2466,14 @@
     ],
     "moto": [
       {
+        "title": "Un duro golpe de realidad para Diogo Moreira, un dolor de cabeza para Honda",
+        "url": "https://espanol.motorsport.com/motogp/news/un-duro-golpe-de-realidad-para-diogo-moreira-un-dolor-de-cabeza-para-honda/10885517/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Tue, 29 Dec 2026 22:02:01 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/Y9lLWNZ2/s6/diogo-moreira-lcr-honda.jpg"
+      },
+      {
         "title": "Diogo Moreira presenta sus disculpas tras su accidente",
         "url": "https://espanol.motorsport.com/motogp/news/diogo-moreira-presenta-disculpas-tras-su-accidente/10885182/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
         "published": "Sun, 27 Dec 2026 15:43:56 +0000",
@@ -2576,14 +2584,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/0R7walV2/s6/track-action.jpg"
-      },
-      {
-        "title": "Raúl Fernández sobre el exigente calendario de MotoGP: \"La temporada es demasiado larga\"",
-        "url": "https://espanol.motorsport.com/motogp/news/raul-fernandez-sobre-exigente-calendario-motogp-temporada-demasiado-larga/10884486/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Tue, 22 Dec 2026 17:32:15 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0R7BNeV2/s6/motogp-hero-walk.jpg"
       }
     ]
   },
