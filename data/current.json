@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:37:56.411087Z",
+  "updatedAt": "2026-12-31T11:37:06.922387Z",
   "year": 2026,
   "f1": {
     "races": [
@@ -2344,6 +2344,14 @@
   "news": {
     "f1": [
       {
+        "title": "La montaña rusa de McLaren en la F1 2026",
+        "url": "https://espanol.motorsport.com/f1/news/la-montana-rusa-de-mclaren-en-la-f1-2026/10885707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Thu, 31 Dec 2026 10:22:04 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/Y9lNvPP2/s6/oscar-piastri-mclaren-lando-no.jpg"
+      },
+      {
         "title": "Resumen de la F1 2026: Racing Bulls lidera la zona media en la mejor temporada de su historia",
         "url": "https://espanol.motorsport.com/f1/news/resumen-f1-2026-racing-bulls-lidera-zona-media-mejor-temporada/10885646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Wed, 30 Dec 2026 18:22:40 +0000",
@@ -2454,14 +2462,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg"
-      },
-      {
-        "title": "Sepang niega negociaciones para reemplazar a Bahréin en el inicio de la F1 2027",
-        "url": "https://espanol.motorsport.com/f1/news/sepang-niega-conversaciones-reemplazar-bahrein-f1-2027/10885438/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Tue, 29 Dec 2026 13:35:29 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YpbAlpj0/s6/la-bandera-nacional-de-malasia-3.jpg"
       }
     ],
     "moto": [
