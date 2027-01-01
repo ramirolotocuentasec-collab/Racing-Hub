@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:04:04.831217Z",
+  "updatedAt": "2027-01-01T22:14:19.316584Z",
   "year": 2027,
   "f1": {
     "races": [
@@ -2344,6 +2344,30 @@
   "news": {
     "f1": [
       {
+        "title": "Reglamento de la F1 2027: guía rápida con los cambios de reglas más importantes",
+        "url": "https://espanol.motorsport.com/f1/news/reglamento-f1-2027-guia-rapida-cambios-reglas-mas-importantes/10885906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Fri, 01 Jan 2027 17:33:21 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/rYEkOpq0/s6/formel-1-reglement-2027-die-wichtigsten-regelaenderungen-im-ueberblick-27010101.jpg"
+      },
+      {
+        "title": "La FIA espera que los cambios de F1 2027 mejoren el equilibrio entre potencia eléctrica y combustión",
+        "url": "https://espanol.motorsport.com/f1/news/fia-espera-cambios-f1-2027-mejoren-equilibrio-potencia-electrica-combustion/10885904/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Fri, 01 Jan 2027 17:22:52 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YP74kZA2/s6/george-russell-mercedes.jpg"
+      },
+      {
+        "title": "Gasly reivindica su gran 2026: “Cuando había un resultado grande, yo estaba ahí”",
+        "url": "https://espanol.motorsport.com/f1/news/gasly-reivindica-gran-2026-cuando-habia-resultado-grande-yo-estaba-ahi/10885895/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Fri, 01 Jan 2027 16:26:30 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/10RkZlE2/s6/pierre-gasly-immer-wenn-es-ein-grosses-ergebnis-zu-holen-gab-war-ich-da-27010104.jpg"
+      },
+      {
         "title": "Cómo las advertencias del hijo de Toto Wolff le ayudan a trabajar con jóvenes pilotos",
         "url": "https://espanol.motorsport.com/f1/news/como-advertencias-hijo-toto-wolff-ayudan-trabajar-jovenes-pilotos/10885864/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Fri, 01 Jan 2027 14:07:25 +0000",
@@ -2438,30 +2462,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/6lmAxw80/s6/max-verstappen-red-bull-racing-3.jpg"
-      },
-      {
-        "title": "¿Ferrari firma a un ingeniero clave de motores de Mercedes para reforzar su proyecto de F1 2027?",
-        "url": "https://espanol.motorsport.com/f1/news/ferrari-ficha-ingeniero-motores-mercedes-ettore-musu-f1-2027/10885714/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 31 Dec 2026 12:47:21 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/YWKAgpBY/s6/lewis-hamilton-ferrari.jpg"
-      },
-      {
-        "title": "Lando Norris es nombrado Miembro de la Orden del Imperio Británico y lo considera \"más especial\" que su título de la F1",
-        "url": "https://espanol.motorsport.com/f1/news/lando-norris-recibe-mbe-reconocimiento-mas-importante-titulo-f1/10885731/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 31 Dec 2026 12:24:31 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6VyKNAvY/s6/lando-norris-mclaren-4.jpg"
-      },
-      {
-        "title": "La montaña rusa de McLaren en la F1 2026",
-        "url": "https://espanol.motorsport.com/f1/news/la-montana-rusa-de-mclaren-en-la-f1-2026/10885707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 31 Dec 2026 10:22:04 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/Y9lNvPP2/s6/oscar-piastri-mclaren-lando-no.jpg"
       }
     ],
     "moto": [
