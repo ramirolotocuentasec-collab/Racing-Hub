@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:14:19.316584Z",
+  "updatedAt": "2027-01-02T02:45:12.069813Z",
   "year": 2027,
   "f1": {
     "races": [
@@ -2344,6 +2344,22 @@
   "news": {
     "f1": [
       {
+        "title": "Cómo ganar el título de F1 antes de tiempo afectó la concentración de Kimi Antonelli",
+        "url": "https://espanol.motorsport.com/f1/news/como-ganar-titulo-f1-antes-tiempo-afecto-concentracion-kimi-antonelli/10885931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Sat, 02 Jan 2027 01:53:36 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/0o5A4GoY/s6/andrea-kimi-antonelli-mercedes.jpg"
+      },
+      {
+        "title": "Bortoleto ve el debut de Audi en F1 mejor de lo esperado pese al cierre amargo",
+        "url": "https://espanol.motorsport.com/f1/news/bortoleto-debut-audi-f1-mejor-esperado-pese-cierre-amargo/10885927/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
+        "published": "Fri, 01 Jan 2027 22:57:39 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/YK15W1B0/s6/gabriel-bortoleto-audi-f1-team.jpg"
+      },
+      {
         "title": "Reglamento de la F1 2027: guía rápida con los cambios de reglas más importantes",
         "url": "https://espanol.motorsport.com/f1/news/reglamento-f1-2027-guia-rapida-cambios-reglas-mas-importantes/10885906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
         "published": "Fri, 01 Jan 2027 17:33:21 +0000",
@@ -2446,25 +2462,17 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/6DGgwOJY/s6/charles-leclerc-ferrari-lewis--3.jpg"
-      },
-      {
-        "title": "LEGO lanza un set de colección de la F1 2026 con los 11 autos y los 22 pilotos en una sola caja",
-        "url": "https://espanol.motorsport.com/f1/news/lego-f1-2026-pack-coleccionista-11-autos-22-pilotos-precio/10885745/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 31 Dec 2026 15:04:00 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6VyK5RvY/s6/lego-speed-champions-3.jpg"
-      },
-      {
-        "title": "Cómo Red Bull y Ford lograron mejorar su motor de F1 en 2026 sin poder tocar el hardware",
-        "url": "https://espanol.motorsport.com/f1/news/como-red-bull-ford-mejoraron-motor-f1-2026-sin-aduo/10885742/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es_us",
-        "published": "Thu, 31 Dec 2026 13:36:41 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/6lmAxw80/s6/max-verstappen-red-bull-racing-3.jpg"
       }
     ],
     "moto": [
+      {
+        "title": "Honda estudiará posibles sanciones a Moreira tras su positivo por alcoholemia",
+        "url": "https://espanol.motorsport.com/motogp/news/honda-estudiara-posibles-sanciones-moreira-positivo-por-alcoholemia/10885925/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
+        "published": "Fri, 01 Jan 2027 22:45:15 +0000",
+        "source": "Motorsport.com",
+        "language": "es",
+        "image": "https://cdn-1.motorsport.com/images/amp/2y7QgW96/s6/diogo-moreira-team-lcr-honda-2.jpg"
+      },
       {
         "title": "La marcha de Márquez abre una etapa de incertidumbre para Ducati y para MotoGP",
         "url": "https://espanol.motorsport.com/motogp/news/marcha-marquez-abre-etapa-incertidumbre-ducati-motogp/10885856/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
@@ -2576,14 +2584,6 @@
         "source": "Motorsport.com",
         "language": "es",
         "image": "https://cdn-1.motorsport.com/images/amp/YP3vb982/s6/fabio-quartararo-yamaha-factor.jpg"
-      },
-      {
-        "title": "Márquez seguirá entrenando en moto como si se prepara para otra temporada, ¿por qué?",
-        "url": "https://espanol.motorsport.com/motogp/news/marquez-seguira-entrenando-moto-como-si-se-prepara-otra-temporada/10884854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTO&utm_term=News&utm_content=es_us",
-        "published": "Thu, 24 Dec 2026 17:27:48 +0000",
-        "source": "Motorsport.com",
-        "language": "es",
-        "image": "https://cdn-1.motorsport.com/images/amp/0rVPaPO0/s6/marc-marquez-ducati-team.jpg"
       }
     ]
   },
